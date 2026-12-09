@@ -29,6 +29,6 @@
     <g class="c-icon"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="15" r="2"/><circle cx="15" cy="8" r="2"/><line x1="6" y1="7" x2="6" y2="13"/><path d="M15 10c0 3-3 5-9 5"/></g>
   </g>
   <text x="60" y="33" fill="#fff9eb" class="sans" font-size="13.5" font-weight="700">GitHub</text>
-  <text x="60" y="51" fill="#aba295" class="mono" font-size="9.5">46 dépôts publics</text>
+  <text x="60" y="51" fill="#aba295" class="mono" font-size="9.5"><!-- CONTACT_REPOS_START -->20 dépôts publics<!-- CONTACT_REPOS_END --></text>
   <text x="192" y="32" text-anchor="end" fill="#9ef0c0" class="mono c-arrow" font-size="12" font-weight="700">↗</text>
 </svg>
