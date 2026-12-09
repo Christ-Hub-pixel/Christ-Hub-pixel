@@ -41,17 +41,16 @@
 </div>
 
 <details>
-<summary><b>⚡ Explorer l'architecture technique &amp; les démos en 1 clic</b></summary>
+<summary><b>Explorer l'architecture technique &amp; les démos en 1 clic</b></summary>
 <br />
-
-| Projet | Domaine | Stack &amp; Architecture | Statut | Accès direct |
-| :--- | :--- | :--- | :---: | :---: |
-| **YODO** | E-Commerce 3D | `JavaScript` · `Three.js` · `GSAP` · `HTML/CSS` | 🟢 Démo Live | [Démo ↗](https://yodo-clothing-brand.vercel.app) · [Code ↗](https://github.com/Christ-Hub-pixel/YODO) |
-| **Analyse Marché** | Data &amp; CLI | `Python` · `CSV / JSON / Excel` · Simulation paniers | 🔵 Stable | [Code ↗](https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche) |
-| **CodeLingo** | Mobile EdTech | `Dart` · `Flutter` · Apprentissage interactif | 🟡 En cours | [Code ↗](https://github.com/Christ-Hub-pixel/codelingo6) |
-| **Amazon Scraper** | Automation | `Python` · `Selenium` · `POO / MVC` · `SQLite` | 🔵 Stable | [Code ↗](https://github.com/Christ-Hub-pixel/amazon_scraper) |
-| **Skill-IA** | Intelligence Artificielle | `Python` · Exploration &amp; outils IA | 🟡 Actif | [Code ↗](https://github.com/Christ-Hub-pixel/skill-IA) |
-
+<div align="center">
+  <img src="./assets/arch-header.svg" alt="Tableau d'architecture technique" width="100%" />
+  <a href="https://yodo-clothing-brand.vercel.app"><img src="./assets/arch-row-yodo.svg" alt="01. YODO - Démo live" width="100%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche"><img src="./assets/arch-row-analyse.svg" alt="02. Analyse Marché - Code source" width="100%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/codelingo6"><img src="./assets/arch-row-codelingo.svg" alt="03. CodeLingo - Code source" width="100%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/amazon_scraper"><img src="./assets/arch-row-scraper.svg" alt="04. Amazon Scraper - Code source" width="100%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/skill-IA"><img src="./assets/arch-row-skillia.svg" alt="05. Skill-IA - Code source" width="100%" /></a>
+</div>
 </details>
 
 <div align="center">
