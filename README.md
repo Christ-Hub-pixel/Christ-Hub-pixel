@@ -65,14 +65,16 @@
 </div>
 
 <details>
-<summary><b>🧠 Mode Recruteur — Fiche Express Stage &amp; Disponibilité</b></summary>
+<summary><b>Mode Recruteur — Fiche Express Stage &amp; Disponibilité</b></summary>
 <br />
-
-- **Formation** : Licence 2 Génie Logiciel — **Institut Ivoirien de Technologie (IIT)**, Grand-Bassam, Côte d'Ivoire.
-- **Recherche actuelle** : **Stage en développement logiciel** (Web Full-Stack, Mobile Flutter, Backend Django REST ou Data/IA).
-- **Distinctions 2026** : 🥈 **2ᵉ place — Hackathon IIT 2026** · 🥉 **3ᵉ place — Vibeathon 2026**.
-- **Liens rapides** : [Portfolio interactif ↗](https://christ-hub-pixel.github.io/portfolio/) · [LinkedIn ↗](https://linkedin.com/in/emian-ezoua) · [Proposer un stage par email ↗](mailto:christezoua57@gmail.com?subject=Opportunit%C3%A9%20de%20stage%20%E2%80%94%20Ezoua%20Emian%20Christ%20Esli&body=Bonjour%20Christ%20Esli%2C%0A%0AJ%27ai%20consult%C3%A9%20votre%20profil%20GitHub%20et%20je%20souhaiterais%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27un%20stage.)
-
+<div align="center">
+  <p align="center">
+    <img src="./assets/recruiter-card.svg" alt="Fiche Recruteur — Formation, Stage recherché et Distinctions 2026" width="100%" />
+  </p>
+  <p align="center">
+    <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/recruiter-cta-portfolio.svg" alt="Portfolio interactif" width="32%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/recruiter-cta-linkedin.svg" alt="Profil LinkedIn" width="32%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Opportunit%C3%A9%20de%20stage%20%E2%80%94%20Ezoua%20Emian%20Christ%20Esli&body=Bonjour%20Christ%20Esli%2C%0A%0AJ%27ai%20consult%C3%A9%20votre%20profil%20GitHub%20et%20je%20souhaiterais%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27un%20stage."><img src="./assets/recruiter-cta-stage.svg" alt="Proposer un stage par email" width="32%" /></a>
+  </p>
+</div>
 </details>
 
 <div align="center">
