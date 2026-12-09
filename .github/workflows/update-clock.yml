@@ -1,4 +1,4 @@
-name: Update Smart Status, Clock & Live Activity
+name: Update Smart Status, Season, Clock & Live Activity
 
 on:
   schedule:
@@ -15,106 +15,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update GMT time, smart status, recent repos, and live KPIs
+      - name: Sync clock, season animations, smart status, and live KPIs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 - <<'PY'
-          import datetime, html, json, os, re, urllib.request
-
-          # 1. Compute Grand-Bassam (Africa/Abidjan = UTC+0) time & context-aware smart status
-          now_utc = datetime.datetime.now(datetime.timezone.utc)
-          current_time = now_utc.strftime('%H:%M GMT')
-          hour = now_utc.hour
-          if 8 <= hour < 18:
-              smart_status = 'EN SESSION · IIT & CODE'
-          elif 18 <= hour < 23:
-              smart_status = 'MODE PROJETS & VEILLE IA'
-          else:
-              smart_status = 'REPOS · RÉPONSE DEMAIN'
-
-          # Update bento-about.svg clock
-          about_path = 'assets/bento-about.svg'
-          with open(about_path, 'r', encoding='utf-8') as f:
-              about = f.read()
-          about = re.sub(
-              r'<!-- CLOCK_START -->.*?<!-- CLOCK_END -->',
-              f'<!-- CLOCK_START -->{current_time}<!-- CLOCK_END -->',
-              about,
-              flags=re.DOTALL,
-          )
-          with open(about_path, 'w', encoding='utf-8') as f:
-              f.write(about)
-
-          # Update bento-live-activity.svg clock & smart status
-          live_path = 'assets/bento-live-activity.svg'
-          with open(live_path, 'r', encoding='utf-8') as f:
-              live = f.read()
-          live = re.sub(
-              r'<!-- LIVE_CLOCK_START -->.*?<!-- LIVE_CLOCK_END -->',
-              f'<!-- LIVE_CLOCK_START -->{current_time}<!-- LIVE_CLOCK_END -->',
-              live,
-              flags=re.DOTALL,
-          )
-          live = re.sub(
-              r'<!-- SMART_STATUS_START -->.*?<!-- SMART_STATUS_END -->',
-              f'<!-- SMART_STATUS_START -->{html.escape(smart_status)}<!-- SMART_STATUS_END -->',
-              live,
-              flags=re.DOTALL,
-          )
-
-          # 2. Fetch live GitHub user & latest pushed repos
-          headers = {'User-Agent': 'GitHub-Actions-Profile-Intelligence'}
-          token = os.environ.get('GH_TOKEN')
-          if token:
-              headers['Authorization'] = f'Bearer {token}'
-          months_fr = ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Juin', 'Juil', 'Août', 'Sep', 'Oct', 'Nov', 'Déc']
-          try:
-              u_req = urllib.request.Request('https://api.github.com/users/Christ-Hub-pixel', headers=headers)
-              user = json.loads(urllib.request.urlopen(u_req, timeout=15).read().decode())
-              r_req = urllib.request.Request('https://api.github.com/users/Christ-Hub-pixel/repos?sort=pushed&per_page=100', headers=headers)
-              repos = json.loads(urllib.request.urlopen(r_req, timeout=15).read().decode())
-
-              # Update live KPIs in bento-stats.svg
-              stars = sum(r.get('stargazers_count', 0) for r in repos)
-              pub_repos = user.get('public_repos', 20)
-              followers = user.get('followers', 39)
-              stats_path = 'assets/bento-stats.svg'
-              with open(stats_path, 'r', encoding='utf-8') as f:
-                  stats = f.read()
-              stats = re.sub(r'<!-- KPI_REPOS_START -->.*?<!-- KPI_REPOS_END -->', f'<!-- KPI_REPOS_START -->{pub_repos} publics<!-- KPI_REPOS_END -->', stats, flags=re.DOTALL)
-              stats = re.sub(r'<!-- KPI_FOLLOWERS_START -->.*?<!-- KPI_FOLLOWERS_END -->', f'<!-- KPI_FOLLOWERS_START -->{followers}<!-- KPI_FOLLOWERS_END -->', stats, flags=re.DOTALL)
-              stats = re.sub(r'<!-- KPI_STARS_START -->.*?<!-- KPI_STARS_END -->', f'<!-- KPI_STARS_START -->{stars}<!-- KPI_STARS_END -->', stats, flags=re.DOTALL)
-              with open(stats_path, 'w', encoding='utf-8') as f:
-                  f.write(stats)
-
-              # Update 3 latest active repos (excluding profile repo itself)
-              recent = [r for r in repos if r.get('name') != 'Christ-Hub-pixel'][:3]
-              for idx, r in enumerate(recent, 1):
-                  name = html.escape(r['name'][:26])
-                  lang = html.escape(r.get('language') or 'Code')
-                  pushed = r.get('pushed_at', '')[:10]
-                  if len(pushed) == 10:
-                      y, m, d = pushed.split('-')
-                      date_str = f"{d} {months_fr[int(m)-1]} {y}"
-                  else:
-                      date_str = 'Récent'
-                  meta = f'{lang} · {date_str}'
-                  live = re.sub(f'<!-- ACT_{idx}_NAME_START -->.*?<!-- ACT_{idx}_NAME_END -->', f'<!-- ACT_{idx}_NAME_START -->{name}<!-- ACT_{idx}_NAME_END -->', live, flags=re.DOTALL)
-                  live = re.sub(f'<!-- ACT_{idx}_META_START -->.*?<!-- ACT_{idx}_META_END -->', f'<!-- ACT_{idx}_META_START -->{meta}<!-- ACT_{idx}_META_END -->', live, flags=re.DOTALL)
-          except Exception as e:
-              print(f'Skipping API update: {e}')
-
-          with open(live_path, 'w', encoding='utf-8') as f:
-              f.write(live)
-          PY
+        run: python3 scripts/update_profile.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet assets/bento-about.svg assets/bento-live-activity.svg assets/bento-stats.svg; then
-            git add assets/bento-about.svg assets/bento-live-activity.svg assets/bento-stats.svg
-            git commit -m "chore: sync smart status, clock, and live activity"
+          if ! git diff --quiet assets/; then
+            git add assets/
+            git commit -m "chore: sync season animations, clock, and live stats"
             git push
           fi
