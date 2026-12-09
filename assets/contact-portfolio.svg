@@ -13,9 +13,9 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .c-beam { animation: cSweep 6.4s ease-in-out 0s infinite; }
-      .c-icon { animation: cFloat 3.8s ease-in-out 0s infinite; }
-      .c-arrow { animation: cArrow 3.2s ease-in-out 0s infinite; }
+      .c-beam { animation: cSweep 8.6s cubic-bezier(0.45, 0, 0.55, 1) 0s infinite; }
+      .c-icon { animation: cFloat 3.8s cubic-bezier(0.45, 0, 0.55, 1) 0s infinite; }
+      .c-arrow { animation: cArrow 3.2s cubic-bezier(0.45, 0, 0.55, 1) 0s infinite; }
       @keyframes cSweep { 0% { transform: translateX(-90px); opacity: 0; } 20% { opacity: 0.9; } 58% { transform: translateX(240px); opacity: 0.9; } 72%, 100% { transform: translateX(240px); opacity: 0; } }
       @keyframes cFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.8px); } }
       @keyframes cArrow { 0%, 100% { transform: translate(0,0); opacity: 0.85; } 50% { transform: translate(2px,-1.5px); opacity: 1; } }

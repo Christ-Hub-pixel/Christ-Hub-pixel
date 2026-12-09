@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="54" viewBox="0 0 860 54" role="img" aria-label="Signature Ezoua Emian Christ Esli">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="50%" stop-color="#131016"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#f4d77a" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#e11d2e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e11d2e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect x="0.5" y="0.5" width="859" height="53" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .w1 { animation: flowA 16s linear infinite; }
+      .w2 { animation: flowB 22s linear infinite; }
+      .dot { animation: breathe 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      @keyframes flowA { from { transform: translateX(0); } to { transform: translateX(-430px); } }
+      @keyframes flowB { from { transform: translateX(-430px); } to { transform: translateX(0); } }
+      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .w1, .w2, .dot { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect x="0.5" y="0.5" width="859" height="53" rx="14" fill="url(#fBg)"/>
+    <g class="w1" opacity="0.28" fill="none" stroke="#f4d77a" stroke-width="1.3">
+      <path d="M0 38 Q 107.5 22, 215 38 T 430 38 T 645 38 T 860 38 T 1075 38 T 1290 38"/>
+    </g>
+    <g class="w2" opacity="0.24" fill="none" stroke="#e11d2e" stroke-width="1.2">
+      <path d="M0 42 Q 107.5 26, 215 42 T 430 42 T 645 42 T 860 42 T 1075 42 T 1290 42"/>
+    </g>
+    <rect x="40" y="0.5" width="780" height="1.2" fill="url(#fLine)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="53" rx="14" fill="none" stroke="#302822" stroke-width="1"/>
+  <circle class="dot" cx="26" cy="27" r="3" fill="#f4d77a"/>
+  <text x="40" y="30.5" fill="#d0c8ba" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2">EZOUA EMIAN CHRIST ESLI · GRAND-BASSAM, CI</text>
+  <text x="836" y="30.5" text-anchor="end" fill="#aba295" class="mono" font-size="10" letter-spacing="1">CONSTRUIT AVEC PASSION · 2026</text>
+</svg>

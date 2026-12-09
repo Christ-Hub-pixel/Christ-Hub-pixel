@@ -56,13 +56,13 @@
         animation: pulseRing 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
       }
       .cursor-blink {
-        animation: blink 1.1s steps(2, start) infinite;
+        animation: blink 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
       }
       .glow-breathe {
         animation: breathe 6.5s ease-in-out infinite;
       }
       .beam-sweep {
-        animation: sweep 7.5s ease-in-out infinite;
+        animation: sweep 9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
       }
       @keyframes pulseRing {
         0% { transform: scale(1); opacity: 0.75; }
@@ -70,8 +70,8 @@
         100% { transform: scale(2.4); opacity: 0; }
       }
       @keyframes blink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.12; }
       }
       @keyframes breathe {
         0%, 100% { opacity: 0.85; }
@@ -93,14 +93,14 @@
       .code-5 { opacity: 0; animation: codeIn 0.45s ease-out 0.67s forwards; }
       .code-6 { opacity: 0; animation: codeIn 0.45s ease-out 0.80s forwards; }
       .wave-gold {
-        animation: waveFlow 11s linear infinite;
+        animation: waveFlow 16s linear infinite;
       }
       .wave-crimson {
-        animation: waveFlowRev 15s linear infinite;
+        animation: waveFlowRev 22s linear infinite;
       }
       .code-orbit {
         stroke-dasharray: 95 910;
-        animation: orbitBorder 5.5s linear infinite;
+        animation: orbitBorder 8.5s linear infinite;
       }
       .dust-1 { animation: dustRise 6.5s ease-in-out 0s infinite; }
       .dust-2 { animation: dustRise 8.0s ease-in-out 1.8s infinite; }
