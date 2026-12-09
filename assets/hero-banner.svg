@@ -92,6 +92,37 @@
       .code-4 { opacity: 0; animation: codeIn 0.45s ease-out 0.54s forwards; }
       .code-5 { opacity: 0; animation: codeIn 0.45s ease-out 0.67s forwards; }
       .code-6 { opacity: 0; animation: codeIn 0.45s ease-out 0.80s forwards; }
+      .wave-gold {
+        animation: waveFlow 11s linear infinite;
+      }
+      .wave-crimson {
+        animation: waveFlowRev 15s linear infinite;
+      }
+      .code-orbit {
+        stroke-dasharray: 95 910;
+        animation: orbitBorder 5.5s linear infinite;
+      }
+      .dust-1 { animation: dustRise 6.5s ease-in-out 0s infinite; }
+      .dust-2 { animation: dustRise 8.0s ease-in-out 1.8s infinite; }
+      .dust-3 { animation: dustRise 7.2s ease-in-out 3.1s infinite; }
+      @keyframes waveFlow {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-430px); }
+      }
+      @keyframes waveFlowRev {
+        from { transform: translateX(-430px); }
+        to { transform: translateX(0px); }
+      }
+      @keyframes orbitBorder {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -1005; }
+      }
+      @keyframes dustRise {
+        0% { transform: translateY(14px); opacity: 0; }
+        30% { opacity: 0.7; }
+        75% { opacity: 0.5; }
+        100% { transform: translateY(-28px); opacity: 0; }
+      }
       @keyframes monoGlow {
         0%, 100% { stroke-opacity: 0.75; filter: drop-shadow(0 0 0px rgba(244,215,122,0)); }
         50% { stroke-opacity: 1; filter: drop-shadow(0 0 6px rgba(244,215,122,0.35)); }
@@ -101,7 +132,7 @@
         to { opacity: 1; transform: translateX(0); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .pulse-ring, .cursor-blink, .glow-breathe, .beam-sweep, .mono-glow, .code-1, .code-2, .code-3, .code-4, .code-5, .code-6 { animation: none !important; opacity: 1 !important; }
+        .pulse-ring, .cursor-blink, .glow-breathe, .beam-sweep, .mono-glow, .code-1, .code-2, .code-3, .code-4, .code-5, .code-6, .wave-gold, .wave-crimson, .code-orbit, .dust-1, .dust-2, .dust-3 { animation: none !important; opacity: 1 !important; }
       }
     </style>
   </defs>
@@ -114,6 +145,19 @@
     <!-- Ambient Breathing Glows -->
     <circle class="glow-breathe" cx="790" cy="12" r="220" fill="url(#crimsonGlow)"/>
     <circle class="glow-breathe" cx="120" cy="260" r="190" fill="url(#goldGlow)"/>
+
+    <!-- Flowing Kinetic Telemetry Waves -->
+    <g class="wave-gold" opacity="0.24" fill="none" stroke="#f4d77a" stroke-width="1.3">
+      <path d="M0 248 Q 107.5 224, 215 248 T 430 248 T 645 248 T 860 248 T 1075 248 T 1290 248"/>
+    </g>
+    <g class="wave-crimson" opacity="0.22" fill="none" stroke="#e11d2e" stroke-width="1.2">
+      <path d="M0 256 Q 107.5 234, 215 256 T 430 256 T 645 256 T 860 256 T 1075 256 T 1290 256"/>
+    </g>
+
+    <!-- Floating Ambient Gold Particles -->
+    <circle class="dust-1" cx="442" cy="180" r="1.8" fill="#f8e192"/>
+    <circle class="dust-2" cx="476" cy="128" r="1.5" fill="#e11d2e"/>
+    <circle class="dust-3" cx="462" cy="226" r="1.4" fill="#f4d77a"/>
 
     <!-- Top Specular Highlight + Animated Beam -->
     <rect x="18" y="0.5" width="824" height="1.5" fill="url(#topSheen)"/>
@@ -169,7 +213,8 @@
   <text x="342" y="235" text-anchor="middle" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700">46 REPOS · 980+</text>
 
   <!-- Right Code Panel -->
-  <rect x="506" y="70" width="326" height="174" rx="14" fill="url(#codeBg)" stroke="#d4af37" stroke-opacity="0.42"/>
+  <rect x="506" y="70" width="326" height="174" rx="14" fill="url(#codeBg)" stroke="#d4af37" stroke-opacity="0.32"/>
+  <rect class="code-orbit" x="506" y="70" width="326" height="174" rx="14" fill="none" stroke="#f8e192" stroke-width="1.6"/>
   <rect x="520" y="70.5" width="298" height="1" fill="#f4d77a" fill-opacity="0.3"/>
 
   <circle cx="526" cy="89" r="4" fill="#ff5f56"/>

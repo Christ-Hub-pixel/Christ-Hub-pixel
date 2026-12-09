@@ -41,10 +41,7 @@
 <!-- 07 · STATISTIQUES & ACTIVITÉ GITHUB -->
 <img src="./assets/stats-header.svg" alt="07 · Statistiques et Activité GitHub" width="100%" />
 
-<p>
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Christ-Hub-pixel&theme=transparent" alt="Détails du profil GitHub" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Christ-Hub-pixel&theme=transparent" alt="Langages les plus utilisés par commit" />
-</p>
+<img src="./assets/bento-stats.svg" alt="Tableau de bord GitHub animé — Activité et Langages" width="100%" />
 
 <p>
   <img src="https://streak-stats.demolab.com/?user=Christ-Hub-pixel&background=090b10&border=382f27&stroke=2a2420&ring=d4af37&fire=e11d2e&currStreakNum=fff9eb&sideNums=f5da82&currStreakLabel=f4d77a&sideLabels=d0c8ba&dates=aba295&border_radius=16" alt="Série de contributions GitHub" />
