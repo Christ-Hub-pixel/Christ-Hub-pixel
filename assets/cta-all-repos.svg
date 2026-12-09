@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="44" viewBox="0 0 422 44" role="img" aria-label="Explorer tous les 46 dépôts GitHub">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="421" height="43" rx="12" fill="#171412" stroke="#d4af37" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="24" cy="22" r="4" fill="#f4d77a"/>
+  <text x="38" y="26" fill="#fff9eb" class="sans" font-size="12.5" font-weight="700">Explorer tous mes dépôts GitHub</text>
+  <text x="400" y="26" text-anchor="end" fill="#f5da82" class="mono" font-size="11" font-weight="700">46 REPOS ↗</text>
+</svg>
