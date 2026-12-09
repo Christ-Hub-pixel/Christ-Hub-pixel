@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="168" viewBox="0 0 860 168" role="img" aria-labelledby="live-title live-desc">
+  <title id="live-title">Statut intelligent et flux d'activité GitHub en direct</title>
+  <desc id="live-desc">Statut contextuel synchronisé avec l'heure de Grand-Bassam et les 3 derniers dépôts actifs de Ezoua Emian Christ Esli.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="55%" stop-color="#110f15"/>
+      <stop offset="100%" stop-color="#191116"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#f4d77a" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#6ee7b7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6d6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#d4af37" opacity="0.1"/>
+    </pattern>
+    <clipPath id="leftClip"><rect x="0.5" y="0.5" width="332" height="167" rx="16"/></clipPath>
+    <clipPath id="rightClip"><rect x="348.5" y="0.5" width="511" height="167" rx="16"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .beam-move { animation: sweep 9.5s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .row-1 { animation: rowBreath 4.8s cubic-bezier(0.45, 0, 0.55, 1) 0s infinite; }
+      .row-2 { animation: rowBreath 4.8s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
+      .row-3 { animation: rowBreath 4.8s cubic-bezier(0.45, 0, 0.55, 1) 2.4s infinite; }
+      @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes sweep { 0% { transform: translateX(200px); opacity: 0; } 20% { opacity: 0.9; } 60% { transform: translateX(920px); opacity: 0.9; } 78%, 100% { transform: translateX(920px); opacity: 0; } }
+      @keyframes rowBreath { 0%, 100% { stroke-opacity: 0.25; } 50% { stroke-opacity: 0.6; } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .beam-move, .row-1, .row-2, .row-3 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- LEFT CARD: SMART CONTEXT-AWARE STATUS -->
+  <g clip-path="url(#leftClip)">
+    <rect x="0.5" y="0.5" width="332" height="167" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="331" height="166" rx="15" fill="url(#dots)"/>
+    <rect x="20" y="0.5" width="292" height="1.3" fill="url(#topSheen)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="332" height="167" rx="16" fill="none" stroke="#382f27" stroke-width="1"/>
+
+  <text x="22" y="29" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.3">STATUT INTELLIGENT</text>
+  <text x="312" y="29" text-anchor="end" fill="#6ee7b7" class="mono" font-size="9.5" font-weight="700">AUTO-SYNC</text>
+  <line x1="22" y1="41" x2="312" y2="41" stroke="#d4af37" stroke-opacity="0.16"/>
+
+  <!-- Smart Live Status Pill -->
+  <rect x="22" y="56" width="290" height="34" rx="10" fill="#0d2118" stroke="#2f7d53" stroke-width="1"/>
+  <circle class="pulse-ring" cx="38" cy="73" r="4" fill="#34d399"/>
+  <circle cx="38" cy="73" r="3.4" fill="#6ee7b7"/>
+  <text x="52" y="77" fill="#d1fae5" class="mono" font-size="11" font-weight="700"><!-- SMART_STATUS_START -->MODE PROJETS &amp; VEILLE IA<!-- SMART_STATUS_END --></text>
+
+  <text x="22" y="114" fill="#aba295" class="mono" font-size="10">HEURE LOCALE</text>
+  <text x="312" y="114" text-anchor="end" fill="#fff9eb" class="mono" font-size="11" font-weight="700"><!-- LIVE_CLOCK_START -->19:25 GMT<!-- LIVE_CLOCK_END --> · CI</text>
+
+  <text x="22" y="136" fill="#aba295" class="mono" font-size="10">RÉPONSE</text>
+  <text x="312" y="136" text-anchor="end" fill="#f5da82" class="sans" font-size="11.5" font-weight="600">&lt; 24h · Ouvert aux stages</text>
+
+  <text x="22" y="155" fill="#7d766b" class="mono" font-size="9">Synchronisé chaque heure via GitHub Actions</text>
+
+  <!-- RIGHT CARD: LIVE RECENT REPO ACTIVITY FEED -->
+  <g clip-path="url(#rightClip)">
+    <rect x="348.5" y="0.5" width="511" height="167" rx="16" fill="url(#bg)"/>
+    <rect x="349" y="1" width="510" height="166" rx="15" fill="url(#dots)"/>
+    <rect x="370" y="0.5" width="468" height="1.3" fill="url(#topSheen)"/>
+    <rect class="beam-move" x="348" y="0.5" width="140" height="1.8" fill="url(#beam)"/>
+  </g>
+  <rect x="348.5" y="0.5" width="511" height="167" rx="16" fill="none" stroke="#382f27" stroke-width="1"/>
+
+  <text x="370" y="29" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.3">DERNIERS DÉPÔTS ACTIFS</text>
+  <text x="838" y="29" text-anchor="end" fill="#aba295" class="mono" font-size="9.5">CLIQUER POUR EXPLORER ↗</text>
+  <line x1="370" y1="41" x2="838" y2="41" stroke="#d4af37" stroke-opacity="0.16"/>
+
+  <!-- Activity Row 1 -->
+  <rect class="row-1" x="370" y="52" width="468" height="30" rx="8" fill="#131118" stroke="#d4af37" stroke-opacity="0.35"/>
+  <circle cx="386" cy="67" r="3.2" fill="#f4d77a"/>
+  <text x="398" y="71" fill="#fff9eb" class="sans" font-size="12" font-weight="700"><!-- ACT_1_NAME_START -->YODO<!-- ACT_1_NAME_END --></text>
+  <text x="824" y="71" text-anchor="end" fill="#c8bfb0" class="mono" font-size="10"><!-- ACT_1_META_START -->JavaScript · 03 Déc 2026<!-- ACT_1_META_END --></text>
+
+  <!-- Activity Row 2 -->
+  <rect class="row-2" x="370" y="88" width="468" height="30" rx="8" fill="#131118" stroke="#ff6b78" stroke-opacity="0.35"/>
+  <circle cx="386" cy="103" r="3.2" fill="#ff6b78"/>
+  <text x="398" y="107" fill="#fff9eb" class="sans" font-size="12" font-weight="700"><!-- ACT_2_NAME_START -->Chroniva<!-- ACT_2_NAME_END --></text>
+  <text x="824" y="107" text-anchor="end" fill="#c8bfb0" class="mono" font-size="10"><!-- ACT_2_META_START -->HTML · 30 Nov 2026<!-- ACT_2_META_END --></text>
+
+  <!-- Activity Row 3 -->
+  <rect class="row-3" x="370" y="124" width="468" height="30" rx="8" fill="#131118" stroke="#6ee7b7" stroke-opacity="0.35"/>
+  <circle cx="386" cy="139" r="3.2" fill="#6ee7b7"/>
+  <text x="398" y="143" fill="#fff9eb" class="sans" font-size="12" font-weight="700"><!-- ACT_3_NAME_START -->portfolio<!-- ACT_3_NAME_END --></text>
+  <text x="824" y="143" text-anchor="end" fill="#c8bfb0" class="mono" font-size="10"><!-- ACT_3_META_START -->JavaScript · 23 Nov 2026<!-- ACT_3_META_END --></text>
+</svg>
