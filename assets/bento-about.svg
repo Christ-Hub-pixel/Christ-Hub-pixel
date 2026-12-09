@@ -30,10 +30,10 @@
       .radar-pulse {
         transform-box: fill-box;
         transform-origin: center;
-        animation: radar 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+        animation: radar 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
       }
       .live-dot {
-        animation: livePulse 2s ease-in-out infinite;
+        animation: livePulse 1.0s ease-in-out infinite;
       }
       @keyframes radar {
         0% { transform: scale(0.6); opacity: 0.75; }
@@ -46,12 +46,12 @@
       }
       .radar-sweep {
         transform-origin: 0px 0px;
-        animation: radarSpin 6.5s linear infinite;
+        animation: radarSpin 3.4s linear infinite;
       }
-      .dot-1 { animation: dotPulse 3.2s ease-in-out 0s infinite; }
-      .dot-2 { animation: dotPulse 3.2s ease-in-out 0.6s infinite; }
-      .dot-3 { animation: dotPulse 3.2s ease-in-out 1.2s infinite; }
-      .award-glow { animation: awardBreath 4.8s ease-in-out infinite; }
+      .dot-1 { animation: dotPulse 1.7s ease-in-out 0s infinite; }
+      .dot-2 { animation: dotPulse 1.7s ease-in-out 0.6s infinite; }
+      .dot-3 { animation: dotPulse 1.7s ease-in-out 1.2s infinite; }
+      .award-glow { animation: awardBreath 2.5s ease-in-out infinite; }
       @keyframes radarSpin {
         from { transform: rotate(0deg); }
         to { transform: rotate(360deg); }
@@ -64,7 +64,7 @@
         0%, 100% { stroke-opacity: 0.38; }
         50% { stroke-opacity: 0.72; }
       }
-      .about-beam { animation: aSweep 9.5s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
+      .about-beam { animation: aSweep 4.9s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
       @keyframes aSweep {
         0% { transform: translateX(-160px); opacity: 0; }
         22% { opacity: 0.85; }

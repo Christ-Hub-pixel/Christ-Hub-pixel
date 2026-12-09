@@ -27,17 +27,17 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sparkle { transform-box: fill-box; transform-origin: center; animation: spark 3.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
-      .stack-beam { animation: sSweep 10s cubic-bezier(0.45, 0, 0.55, 1) 0.8s infinite; }
-      .t-glow-1 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
-      .t-glow-2 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 0.45s infinite; }
-      .t-glow-3 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 0.9s infinite; }
-      .t-glow-4 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 1.35s infinite; }
-      .t-glow-5 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 1.8s infinite; }
-      .t-glow-6 { animation: tileGlow 6.4s cubic-bezier(0.45, 0, 0.55, 1) 2.25s infinite; }
-      .t-icon-a { animation: tFloat 5.2s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
-      .t-icon-b { animation: tFloat 5.6s cubic-bezier(0.45, 0, 0.55, 1) 0.7s infinite; }
-      .t-icon-c { animation: tFloat 5.0s cubic-bezier(0.45, 0, 0.55, 1) 1.4s infinite; }
+      .sparkle { transform-box: fill-box; transform-origin: center; animation: spark 2.0s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .stack-beam { animation: sSweep 5.2s cubic-bezier(0.45, 0, 0.55, 1) 0.8s infinite; }
+      .t-glow-1 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
+      .t-glow-2 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 0.45s infinite; }
+      .t-glow-3 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 0.9s infinite; }
+      .t-glow-4 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 1.35s infinite; }
+      .t-glow-5 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 1.8s infinite; }
+      .t-glow-6 { animation: tileGlow 3.3s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
+      .t-icon-a { animation: tFloat 2.7s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
+      .t-icon-b { animation: tFloat 2.9s cubic-bezier(0.45, 0, 0.55, 1) 0.7s infinite; }
+      .t-icon-c { animation: tFloat 2.6s cubic-bezier(0.45, 0, 0.55, 1) 1.4s infinite; }
       @keyframes spark { 0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; } 50% { transform: scale(1.16) rotate(10deg); opacity: 1; } }
       @keyframes tileGlow { 0%, 100% { opacity: 0.4; } 35% { opacity: 1; } 70% { opacity: 0.4; } }
       @keyframes tFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-1.8px); } }

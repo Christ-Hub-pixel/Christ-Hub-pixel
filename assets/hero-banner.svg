@@ -62,7 +62,7 @@
         animation: breathe 6.5s ease-in-out infinite;
       }
       .beam-sweep {
-        animation: sweep 9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+        animation: sweep 4.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
       }
       @keyframes pulseRing {
         0% { transform: scale(1); opacity: 0.75; }
@@ -86,29 +86,29 @@
       .mono-glow {
         animation: monoGlow 4.6s ease-in-out infinite;
       }
-      .code-1 { opacity: 0; animation: codeIn 0.45s ease-out 0.15s forwards; }
-      .code-2 { opacity: 0; animation: codeIn 0.45s ease-out 0.28s forwards; }
-      .code-3 { opacity: 0; animation: codeIn 0.45s ease-out 0.41s forwards; }
-      .code-4 { opacity: 0; animation: codeIn 0.45s ease-out 0.54s forwards; }
-      .code-5 { opacity: 0; animation: codeIn 0.45s ease-out 0.67s forwards; }
-      .code-6 { opacity: 0; animation: codeIn 0.45s ease-out 0.80s forwards; }
+      .code-1 { opacity: 0; animation: codeIn 0.22s ease-out 0.05s forwards; }
+      .code-2 { opacity: 0; animation: codeIn 0.22s ease-out 0.10s forwards; }
+      .code-3 { opacity: 0; animation: codeIn 0.22s ease-out 0.15s forwards; }
+      .code-4 { opacity: 0; animation: codeIn 0.22s ease-out 0.20s forwards; }
+      .code-5 { opacity: 0; animation: codeIn 0.22s ease-out 0.25s forwards; }
+      .code-6 { opacity: 0; animation: codeIn 0.22s ease-out 0.30s forwards; }
       .wave-gold {
-        animation: waveFlow 16s linear infinite;
+        animation: waveFlow 8.5s linear infinite;
       }
       .wave-crimson {
-        animation: waveFlowRev 22s linear infinite;
+        animation: waveFlowRev 11.5s linear infinite;
       }
       .code-orbit {
         stroke-dasharray: 95 910;
-        animation: orbitBorder 8.5s linear infinite;
+        animation: orbitBorder 4.5s linear infinite;
       }
       .dust-1 { animation: dustRise 6.5s ease-in-out 0s infinite; }
       .dust-2 { animation: dustRise 8.0s ease-in-out 1.8s infinite; }
       .dust-3 { animation: dustRise 7.2s ease-in-out 3.1s infinite; }
-      .s-fall-1 { animation: seasonFallA 9.5s linear infinite; }
-      .s-fall-2 { animation: seasonFallB 12s linear infinite; }
-      .s-fall-3 { animation: seasonFallC 14.5s linear infinite; }
-      .s-rise-1 { animation: seasonRise 8.5s ease-in-out infinite; }
+      .s-fall-1 { animation: seasonFallA 5.2s linear infinite; }
+      .s-fall-2 { animation: seasonFallB 6.6s linear infinite; }
+      .s-fall-3 { animation: seasonFallC 8.0s linear infinite; }
+      .s-rise-1 { animation: seasonRise 4.5s ease-in-out infinite; }
       .s-rise-2 { animation: seasonRise 11s ease-in-out infinite; }
       @keyframes seasonFallA {
         0% { transform: translate(0px, 0px); opacity: 0; }

@@ -13,8 +13,8 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .beam { animation: sw 8.4s cubic-bezier(0.45, 0, 0.55, 1) 0.5s infinite; }
-      .dot { animation: dp 3.4s cubic-bezier(0.45, 0, 0.55, 1) 0.5s infinite; }
+      .beam { animation: sw 4.4s cubic-bezier(0.45, 0, 0.55, 1) 0.5s infinite; }
+      .dot { animation: dp 1.8s cubic-bezier(0.45, 0, 0.55, 1) 0.5s infinite; }
       @keyframes sw { 0% { transform: translateX(-70px); opacity: 0; } 22% { opacity: 0.9; } 60% { transform: translateX(168px); opacity: 0.9; } 78%, 100% { transform: translateX(168px); opacity: 0; } }
       @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
       @media (prefers-reduced-motion: reduce) { .beam, .dot { animation: none !important; } }

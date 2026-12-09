@@ -21,10 +21,10 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .comet { stroke-dasharray: 80 1160; animation: orbit 9.5s linear 3s infinite; }
-      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.5s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .comet { stroke-dasharray: 80 1160; animation: orbit 4.9s linear 1.6s infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 1.3s cubic-bezier(0.2,0.8,0.2,1) infinite; }
       .pipe-dash { stroke-dasharray: 4 4; animation: flow 1.2s linear infinite; }
-      .arrow-nudge { animation: nudge 3.8s cubic-bezier(0.45, 0, 0.55, 1) 1.1s infinite; }
+      .arrow-nudge { animation: nudge 2.0s cubic-bezier(0.45, 0, 0.55, 1) 1.1s infinite; }
       @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1240; } }
       @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.5); opacity: 0; } }
       @keyframes flow { from { stroke-dashoffset: 16; } to { stroke-dashoffset: 0; } }

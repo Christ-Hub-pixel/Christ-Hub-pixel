@@ -21,13 +21,13 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .comet { stroke-dasharray: 80 1160; animation: orbit 9.2s linear infinite; }
-      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.3s cubic-bezier(0.2,0.8,0.2,1) infinite; }
-      .cube-float { animation: floatY 4.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
-      .ring-spin { transform-origin: 364px 96px; animation: spin 14s linear infinite; }
-      .ring-spin-rev { transform-origin: 364px 96px; animation: spinRev 18s linear infinite; }
-      .arrow-nudge { animation: nudge 3.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
-      .wave-flow { animation: wave 14s linear infinite; }
+      .comet { stroke-dasharray: 80 1160; animation: orbit 4.8s linear infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 1.2s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .cube-float { animation: floatY 2.5s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .ring-spin { transform-origin: 364px 96px; animation: spin 7.3s linear infinite; }
+      .ring-spin-rev { transform-origin: 364px 96px; animation: spinRev 9.4s linear infinite; }
+      .arrow-nudge { animation: nudge 2.0s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .wave-flow { animation: wave 7.3s linear infinite; }
       @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1240; } }
       @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.6); opacity: 0; } }
       @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }

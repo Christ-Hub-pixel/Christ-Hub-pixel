@@ -14,9 +14,9 @@
     <clipPath id="fClip"><rect x="0.5" y="0.5" width="859" height="53" rx="14"/></clipPath>
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .w1 { animation: flowA 16s linear infinite; }
-      .w2 { animation: flowB 22s linear infinite; }
-      .dot { animation: breathe 3.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .w1 { animation: flowA 8.3s linear infinite; }
+      .w2 { animation: flowB 11.4s linear infinite; }
+      .dot { animation: breathe 1.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
       @keyframes flowA { from { transform: translateX(0); } to { transform: translateX(-430px); } }
       @keyframes flowB { from { transform: translateX(-430px); } to { transform: translateX(0); } }
       @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }

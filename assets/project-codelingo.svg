@@ -21,13 +21,13 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .comet { stroke-dasharray: 80 1160; animation: orbit 10.2s linear 2.1s infinite; }
-      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s cubic-bezier(0.2,0.8,0.2,1) infinite; }
-      .line-1 { animation: typeBar 3.6s ease-in-out 0.0s infinite; }
-      .line-2 { animation: typeBar 3.6s ease-in-out 0.45s infinite; }
-      .line-3 { animation: typeBar 3.6s ease-in-out 0.9s infinite; }
+      .comet { stroke-dasharray: 80 1160; animation: orbit 5.3s linear 1.1s infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 1.2s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .line-1 { animation: typeBar 1.9s ease-in-out 0.0s infinite; }
+      .line-2 { animation: typeBar 1.9s ease-in-out 0.45s infinite; }
+      .line-3 { animation: typeBar 1.9s ease-in-out 0.9s infinite; }
       .cur { animation: blink 1.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
-      .arrow-nudge { animation: nudge 4.0s cubic-bezier(0.45, 0, 0.55, 1) 0.8s infinite; }
+      .arrow-nudge { animation: nudge 2.1s cubic-bezier(0.45, 0, 0.55, 1) 0.8s infinite; }
       @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1240; } }
       @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.5); opacity: 0; } }
       @keyframes typeBar { 0%, 100% { opacity: 0.35; } 45% { opacity: 1; } }

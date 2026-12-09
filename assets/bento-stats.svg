@@ -63,11 +63,11 @@
       .curve-draw {
         stroke-dasharray: 640;
         stroke-dashoffset: 640;
-        animation: drawLine 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+        animation: drawLine 1.0s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards;
       }
       .area-fade {
         opacity: 0;
-        animation: fadeIn 1.4s ease-out 0.6s forwards;
+        animation: fadeIn 0.6s ease-out 0.2s forwards;
       }
       .peak-pulse {
         transform-box: fill-box;
@@ -87,21 +87,21 @@
         transform-origin: 598px 232px;
         animation: spinRev 30s linear infinite;
       }
-      .beam-chart { animation: sweepChart 8.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
-      .beam-lang { animation: sweepLang 9.4s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
-      .glint-1 { animation: glintMove 5.2s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
-      .glint-2 { animation: glintMove 5.2s cubic-bezier(0.45, 0, 0.55, 1) 0.45s infinite; }
-      .glint-3 { animation: glintMove 5.2s cubic-bezier(0.45, 0, 0.55, 1) 0.9s infinite; }
-      .glint-4 { animation: glintMove 5.2s cubic-bezier(0.45, 0, 0.55, 1) 1.35s infinite; }
-      .glint-5 { animation: glintMove 5.2s cubic-bezier(0.45, 0, 0.55, 1) 1.8s infinite; }
+      .beam-chart { animation: sweepChart 4.6s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .beam-lang { animation: sweepLang 5.0s cubic-bezier(0.45, 0, 0.55, 1) 1.2s infinite; }
+      .glint-1 { animation: glintMove 2.6s cubic-bezier(0.45, 0, 0.55, 1) 0.0s infinite; }
+      .glint-2 { animation: glintMove 2.6s cubic-bezier(0.45, 0, 0.55, 1) 0.45s infinite; }
+      .glint-3 { animation: glintMove 2.6s cubic-bezier(0.45, 0, 0.55, 1) 0.9s infinite; }
+      .glint-4 { animation: glintMove 2.6s cubic-bezier(0.45, 0, 0.55, 1) 1.35s infinite; }
+      .glint-5 { animation: glintMove 2.6s cubic-bezier(0.45, 0, 0.55, 1) 1.8s infinite; }
       .kpi-bar {
         transform-origin: left center;
-        animation: barGrow 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        animation: barGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       .spark-draw {
         stroke-dasharray: 120;
         stroke-dashoffset: 120;
-        animation: drawSpark 2.8s ease-in-out infinite alternate;
+        animation: drawSpark 1.4s ease-in-out infinite alternate;
       }
       @keyframes drawLine { to { stroke-dashoffset: 0; } }
       @keyframes fadeIn { to { opacity: 1; } }
@@ -215,12 +215,12 @@
 
   <!-- Traveling Glowing Orb along the exact Contribution Curve (SMIL animateMotion) -->
   <circle r="10" fill="url(#peakGlow)">
-    <animateMotion dur="8.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1" rotate="auto">
+    <animateMotion dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1" rotate="auto">
       <mpath href="#contribCurve"/>
     </animateMotion>
   </circle>
   <circle r="3.6" fill="#fff9eb" stroke="#f4d77a" stroke-width="1.2">
-    <animateMotion dur="8.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1" rotate="auto">
+    <animateMotion dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1" rotate="auto">
       <mpath href="#contribCurve"/>
     </animateMotion>
   </circle>
