@@ -1,57 +1,68 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Ezoua Emian Christ Esli - génie logiciel, web et mobile" width="100%" />
+
+<!-- 00 · HERO ID -->
+<img src="./assets/hero-banner.svg" alt="Ezoua Emian Christ Esli — Développeur Web, Mobile et IA" width="100%" />
+
+<br /><br />
+
+<!-- 01–03 · PROFIL, LOCALISATION & FOCUS -->
+<img src="./assets/bento-about.svg" alt="Profil, Distinctions, Localisation et Focus actuel" width="100%" />
+
+<br /><br />
+
+<!-- 04 · PROJETS EN VEDETTE (CARTES CLIQUABLES) -->
+<img src="./assets/projects-header.svg" alt="04 · Projets en vedette" width="100%" />
+
+<a href="https://github.com/Christ-Hub-pixel/YODO">
+  <img src="./assets/project-yodo.svg" alt="01. YODO — Boutique web multipage" width="100%" />
+</a>
+
+<a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche">
+  <img src="./assets/project-analyse.svg" alt="02. Analyse Comparative de Marché — Outil Python CLI" width="100%" />
+</a>
+
+<a href="https://github.com/Christ-Hub-pixel/codelingo6">
+  <img src="./assets/project-codelingo.svg" alt="03. CodeLingo — Application mobile Flutter" width="100%" />
+</a>
+
+<a href="https://github.com/Christ-Hub-pixel/amazon_scraper">
+  <img src="./assets/project-scraper.svg" alt="04. Amazon Scraper — Python POO et MVC" width="100%" />
+</a>
+
+<p>
+  <a href="https://yodo-clothing-brand.vercel.app"><img src="https://img.shields.io/badge/D%C3%A9mo_YODO-Ouvrir_%E2%86%97-0f1f17?style=flat-square&labelColor=090b10&color=2c6e49" alt="Voir la démo YODO" /></a>
+  <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="https://img.shields.io/badge/Tous_mes_d%C3%A9p%C3%B4ts-46_repos_%E2%86%97-d4af37?style=flat-square&labelColor=090b10&color=d4af37" alt="Voir tous mes dépôts GitHub" /></a>
+</p>
+
+<br />
+
+<!-- 05–06 · ATOUTS & STACK TECHNIQUE -->
+<img src="./assets/bento-stack.svg" alt="Atouts et Stack technique" width="100%" />
+
+<br /><br />
+
+<!-- 07 · STATISTIQUES & ACTIVITÉ GITHUB -->
+<img src="./assets/stats-header.svg" alt="07 · Statistiques et Activité GitHub" width="100%" />
+
+<p>
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Christ-Hub-pixel&theme=transparent" alt="Détails du profil GitHub" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Christ-Hub-pixel&theme=transparent" alt="Langages les plus utilisés par commit" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=Christ-Hub-pixel&background=090b10&border=352c24&stroke=2a2420&ring=d4af37&fire=e11d2e&currStreakNum=fff8e5&sideNums=f4d77a&currStreakLabel=d4af37&sideLabels=c4bba5&dates=8b8579&border_radius=14" alt="Série de contributions GitHub" />
+</p>
+
+<br />
+
+<!-- 08 · RESTONS EN CONTACT -->
+<sub><code>08 · RESTONS EN CONTACT</code></sub>
+
+<p>
+  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-%E2%86%97-d4af37?style=flat-square&labelColor=090b10" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/emian-ezoua"><img src="https://img.shields.io/badge/LINKEDIN-%E2%86%97-c1121f?style=flat-square&labelColor=090b10&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:christezoua57@gmail.com"><img src="https://img.shields.io/badge/EMAIL-%E2%86%97-352c24?style=flat-square&labelColor=090b10&logo=gmail&logoColor=f4d77a" alt="Email" /></a>
+  <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="https://img.shields.io/badge/GITHUB_REPOS-%E2%86%97-1c1816?style=flat-square&labelColor=090b10&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
 </div>
-
-<p align="center">
-  Étudiant en génie logiciel à l’Institut Ivoirien de Technologie (IIT), Grand-Bassam, Côte d’Ivoire.<br />
-  Je construis des projets web et mobiles et j’explore l’IA et l’analyse de données.
-</p>
-
-<p align="center">
-  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visiter-D4AF37?style=for-the-badge" alt="Visiter mon portfolio" /></a>
-  <a href="https://linkedin.com/in/emian-ezoua"><img src="https://img.shields.io/badge/LinkedIn-C1121F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mon profil LinkedIn" /></a>
-  <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="https://img.shields.io/badge/Dépôts_GitHub-Explorer-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Explorer mes dépôts GitHub" /></a>
-</p>
-
----
-
-<h3><img src="./assets/section-about.svg" alt="À propos" width="100%" /></h3>
-
-- 🎓 Étudiant en Licence 2 de génie logiciel à l’IIT.
-- 🔎 Intéressé par les applications utiles, le développement mobile et les données.
-- 🤝 J’apprends en réalisant des projets, seul ou en équipe.
-- 🎯 Je recherche un stage en développement logiciel.
-
-<h3><img src="./assets/section-technologies.svg" alt="Technologies explorées" width="100%" /></h3>
-
-**Langages :** Python · JavaScript · Dart · C++ · HTML · CSS  
-**Frameworks et outils :** Flutter · Django REST · PostgreSQL · Docker · Three.js · GSAP · Selenium · SQLite
-
-<h3><img src="./assets/section-projects.svg" alt="Projets en vedette" width="100%" /></h3>
-
-- 🟨 **[YODO](https://github.com/Christ-Hub-pixel/YODO)** - boutique web multipage de démonstration, réalisée avec HTML, CSS, JavaScript, Three.js et GSAP. [Voir la démo](https://yodo-clothing-brand.vercel.app).
-- 🔴 **[Analyse Comparative de Marché](https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche)** - outil Python en ligne de commande pour comparer des prix depuis des fichiers CSV, JSON et Excel, et simuler des paniers.
-- 🟨 **[CodeLingo](https://github.com/Christ-Hub-pixel/codelingo6)** - projet d’application Flutter en développement.
-- 🔴 **[Amazon Scraper](https://github.com/Christ-Hub-pixel/amazon_scraper)** - projet Python avec Selenium, export CSV et stockage SQLite pour une étude de marché.
-
-[Parcourir tous mes dépôts →](https://github.com/Christ-Hub-pixel?tab=repositories)
-
-<h3><img src="./assets/section-awards.svg" alt="Distinctions" width="100%" /></h3>
-
-- 🥈 2ᵉ place - Hackathon IIT 2026
-- 🥉 3ᵉ place - Vibeathon 2026
-
-<h3><img src="./assets/section-activity.svg" alt="Activité GitHub" width="100%" /></h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Christ-Hub-pixel&amp;bg_color=0d1117&amp;color=f4d77a&amp;line=d4af37&amp;point=e11d2e&amp;area=true&amp;hide_border=true&amp;custom_title=Activite%20GitHub" alt="Graphique des contributions GitHub au fil du temps" width="100%" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Christ-Hub-pixel&amp;show_icons=true&amp;theme=dark&amp;title_color=D4AF37&amp;icon_color=E11D2E&amp;text_color=F5F1E6&amp;bg_color=0D1117&amp;ring_color=D4AF37&amp;border_color=30363D&amp;hide_border=true&amp;locale=fr" alt="Statistiques GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Christ-Hub-pixel&amp;layout=compact&amp;theme=dark&amp;title_color=D4AF37&amp;text_color=F5F1E6&amp;bg_color=0D1117&amp;border_color=30363D&amp;hide_border=true&amp;locale=fr" alt="Langages présents dans mes dépôts" />
-</p>
-
-<h3><img src="./assets/section-contact.svg" alt="Contact" width="100%" /></h3>
-
-Pour parler d’un stage ou d’un projet, écris-moi via [mon portfolio](https://christ-hub-pixel.github.io/portfolio/) ou [LinkedIn](https://linkedin.com/in/emian-ezoua).

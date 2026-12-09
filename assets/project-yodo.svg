@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="84" viewBox="0 0 860 84" role="img" aria-label="01. YODO — Boutique web multipage">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0d13"/>
+      <stop offset="100%" stop-color="#171216"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="83" rx="14" fill="url(#bg)" stroke="#3a3128" stroke-width="1"/>
+  <rect x="0.5" y="14" width="3.5" height="56" rx="1.75" fill="#d4af37"/>
+
+  <text x="24" y="30" fill="#d4af37" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">01.</text>
+  <text x="52" y="30" fill="#fff8e5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">YODO</text>
+  <rect x="114" y="16" width="80" height="19" rx="9.5" fill="#0f1f17" stroke="#2c6e49"/>
+  <text x="154" y="29" text-anchor="middle" fill="#9ef0c0" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700">DÉMO LIVE</text>
+
+  <text x="24" y="53" fill="#c4bba5" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Boutique web multipage de démonstration avec animations fluides et scènes 3D interactives.</text>
+
+  <!-- Tech pills -->
+  <rect x="24" y="61" width="76" height="16" rx="4" fill="#1c1816" stroke="#453a2e"/>
+  <text x="62" y="72.5" text-anchor="middle" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="9.5">JavaScript</text>
+
+  <rect x="108" y="61" width="66" height="16" rx="4" fill="#1c1816" stroke="#453a2e"/>
+  <text x="141" y="72.5" text-anchor="middle" fill="#eee9e2" font-family="Consolas, 'Courier New', monospace" font-size="9.5">Three.js</text>
+
+  <rect x="182" y="61" width="46" height="16" rx="4" fill="#1c1816" stroke="#453a2e"/>
+  <text x="205" y="72.5" text-anchor="middle" fill="#eee9e2" font-family="Consolas, 'Courier New', monospace" font-size="9.5">GSAP</text>
+
+  <rect x="236" y="61" width="76" height="16" rx="4" fill="#1c1816" stroke="#453a2e"/>
+  <text x="274" y="72.5" text-anchor="middle" fill="#eee9e2" font-family="Consolas, 'Courier New', monospace" font-size="9.5">HTML · CSS</text>
+
+  <!-- Right CTA -->
+  <rect x="752" y="28" width="84" height="28" rx="8" fill="#1d1814" stroke="#d4af37" stroke-opacity="0.6"/>
+  <text x="794" y="46" text-anchor="middle" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700">Repo ↗</text>
+</svg>

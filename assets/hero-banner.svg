@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ezoua Emian Christ Esli — Développeur Web, Mobile et IA</title>
+  <desc id="hero-desc">Carte d'identité développeur de Ezoua Emian Christ Esli, étudiant en Licence 2 Génie Logiciel à l'IIT Grand-Bassam.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="60%" stop-color="#131015"/>
+      <stop offset="100%" stop-color="#271015"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4d77a"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4d77a"/>
+      <stop offset="65%" stop-color="#fff8e5"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#d4af37" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="859" height="249" rx="18" fill="url(#bg)" stroke="#352c24" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="248" rx="17" fill="url(#dots)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="800" cy="-10" r="170" fill="#c1121f" opacity="0.16"/>
+  <circle cx="720" cy="240" r="130" fill="#d4af37" opacity="0.08"/>
+
+  <!-- Top Eyebrow Row -->
+  <text x="28" y="34" fill="#a89f8d" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" letter-spacing="1.6">00 · IDENTITÉ DÉVELOPPEUR</text>
+
+  <!-- Status Pill -->
+  <rect x="652" y="18" width="180" height="24" rx="12" fill="#0f1f17" stroke="#2c6e49" stroke-width="1"/>
+  <circle cx="668" cy="30" r="4" fill="#69db9a"/>
+  <text x="680" y="34" fill="#9ef0c0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">DISPONIBLE · STAGE</text>
+
+  <!-- Divider -->
+  <line x1="28" y1="50" x2="832" y2="50" stroke="#d4af37" stroke-opacity="0.18"/>
+
+  <!-- Monogram Badge -->
+  <rect x="28" y="68" width="52" height="52" rx="12" fill="#161216" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="54" y="101" text-anchor="middle" fill="url(#gold)" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="1">CE</text>
+
+  <!-- Name & Handle -->
+  <text x="94" y="92" fill="url(#titleGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700">Ezoua Emian Christ Esli</text>
+  <text x="94" y="114" fill="#c4bba5" font-family="Consolas, 'Courier New', monospace" font-size="12">@Christ-Hub-pixel · IIT Grand-Bassam, Côte d'Ivoire</text>
+
+  <!-- Headline & Tagline -->
+  <text x="28" y="152" fill="#f4d77a" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Développeur Web, Mobile &amp; Explorateur IA</text>
+  <text x="28" y="176" fill="#d9d2c5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Étudiant en L2 Génie Logiciel — je conçois des applications utiles,</text>
+  <text x="28" y="194" fill="#d9d2c5" font-family="Segoe UI, Arial, sans-serif" font-size="13">des interfaces modernes et des outils data orientés impact.</text>
+
+  <!-- Domain Pills -->
+  <rect x="28" y="208" width="54" height="24" rx="12" fill="#d4af37" fill-opacity="0.12" stroke="#d4af37" stroke-opacity="0.55"/>
+  <text x="55" y="224" text-anchor="middle" fill="#fff8e5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">WEB</text>
+
+  <rect x="90" y="208" width="70" height="24" rx="12" fill="#d4af37" fill-opacity="0.12" stroke="#d4af37" stroke-opacity="0.55"/>
+  <text x="125" y="224" text-anchor="middle" fill="#fff8e5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">MOBILE</text>
+
+  <rect x="168" y="208" width="84" height="24" rx="12" fill="#c1121f" fill-opacity="0.24" stroke="#e11d2e" stroke-opacity="0.75"/>
+  <text x="210" y="224" text-anchor="middle" fill="#fff8e5" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">IA &amp; DATA</text>
+
+  <rect x="260" y="208" width="128" height="24" rx="12" fill="#18151a" stroke="#4a423a" stroke-width="1"/>
+  <text x="324" y="224" text-anchor="middle" fill="#d4af37" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700">46 REPOS · 980+</text>
+
+  <!-- Right Code Panel -->
+  <rect x="518" y="68" width="314" height="164" rx="14" fill="#080a0f" fill-opacity="0.86" stroke="#d4af37" stroke-opacity="0.42"/>
+  <circle cx="538" cy="87" r="4" fill="#e11d2e"/>
+  <circle cx="552" cy="87" r="4" fill="#d4af37"/>
+  <circle cx="566" cy="87" r="4" fill="#69db9a"/>
+  <text x="584" y="91" fill="#a89f8d" font-family="Consolas, 'Courier New', monospace" font-size="11">profil.js</text>
+  <line x1="532" y1="102" x2="818" y2="102" stroke="#d4af37" stroke-opacity="0.2"/>
+
+  <text x="536" y="126" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="12">const</text>
+  <text x="576" y="126" fill="#ffffff" font-family="Consolas, 'Courier New', monospace" font-size="12">dev = {</text>
+
+  <text x="550" y="148" fill="#e11d2e" font-family="Consolas, 'Courier New', monospace" font-size="11.5">role:</text>
+  <text x="592" y="148" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="11.5">"Génie Logiciel L2",</text>
+
+  <text x="550" y="168" fill="#e11d2e" font-family="Consolas, 'Courier New', monospace" font-size="11.5">stack:</text>
+  <text x="598" y="168" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="11.5">["Python","Flutter","JS"],</text>
+
+  <text x="550" y="188" fill="#e11d2e" font-family="Consolas, 'Courier New', monospace" font-size="11.5">awards:</text>
+  <text x="604" y="188" fill="#fff0cc" font-family="Consolas, 'Courier New', monospace" font-size="11.5">["2e IIT", "3e Vibeathon"],</text>
+
+  <text x="550" y="208" fill="#e11d2e" font-family="Consolas, 'Courier New', monospace" font-size="11.5">motto:</text>
+  <text x="598" y="208" fill="#9ef0c0" font-family="Consolas, 'Courier New', monospace" font-size="11.5">"Apprendre en bâtissant"</text>
+
+  <text x="536" y="224" fill="#f4d77a" font-family="Consolas, 'Courier New', monospace" font-size="12">};</text>
+</svg>

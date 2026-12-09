@@ -1,0 +1,44 @@
+name: Update Grand-Bassam Clock
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-clock:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update GMT time in bento-about.svg
+        run: |
+          CURRENT_TIME=$(TZ="Africa/Abidjan" date +"%H:%M GMT")
+          python3 -c "
+          import re
+          path = 'assets/bento-about.svg'
+          with open(path, 'r', encoding='utf-8') as f:
+              content = f.read()
+          updated = re.sub(
+              r'<!-- CLOCK_START -->.*?<!-- CLOCK_END -->',
+              '<!-- CLOCK_START -->$CURRENT_TIME<!-- CLOCK_END -->',
+              content,
+              flags=re.DOTALL,
+          )
+          with open(path, 'w', encoding='utf-8') as f:
+              f.write(updated)
+          "
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/bento-about.svg; then
+            git add assets/bento-about.svg
+            git commit -m "chore: update Grand-Bassam clock"
+            git push
+          fi
