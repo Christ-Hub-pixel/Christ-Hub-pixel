@@ -72,7 +72,7 @@
     <img src="./assets/recruiter-card.svg" alt="Fiche Recruteur - Formation, Stage recherché et Distinctions 2026" width="100%" />
   </p>
   <p align="center">
-    <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/recruiter-cta-portfolio.svg" alt="Portfolio interactif" width="32%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/recruiter-cta-linkedin.svg" alt="Profil LinkedIn" width="32%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Opportunit%C3%A9%20de%20stage%20%E2%80%94%20Ezoua%20Emian%20Christ%20Esli&body=Bonjour%20Christ%20Esli%2C%0A%0AJ%27ai%20consult%C3%A9%20votre%20profil%20GitHub%20et%20je%20souhaiterais%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27un%20stage."><img src="./assets/recruiter-cta-stage.svg" alt="Proposer un stage par email" width="32%" /></a>
+    <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/recruiter-cta-portfolio.svg" alt="Portfolio interactif" width="32%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/recruiter-cta-linkedin.svg" alt="Profil LinkedIn" width="32%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Opportunit%C3%A9%20de%20stage%20-%20Ezoua%20Emian%20Christ%20Esli&body=Bonjour%20Christ%20Esli%2C%0A%0AJ%27ai%20consult%C3%A9%20votre%20profil%20GitHub%20et%20je%20souhaiterais%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27un%20stage."><img src="./assets/recruiter-cta-stage.svg" alt="Proposer un stage par email" width="32%" /></a>
   </p>
 </div>
 </details>
@@ -104,7 +104,7 @@
 </p>
 
 <p align="center">
-  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="24%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="24%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Prise%20de%20contact%20%E2%80%94%20GitHub%20Portfolio"><img src="./assets/contact-email.svg" alt="Email" width="24%" /></a> <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/contact-github.svg" alt="GitHub" width="24%" /></a>
+  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="24%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="24%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Prise%20de%20contact%20-%20GitHub%20Portfolio"><img src="./assets/contact-email.svg" alt="Email" width="24%" /></a> <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/contact-github.svg" alt="GitHub" width="24%" /></a>
 </p>
 
 </div>
@@ -113,9 +113,9 @@
 <summary><b>💬 Actions rapides - Démarrer une discussion pré-remplie en 1 clic</b></summary>
 <br />
 <p align="center">
-  <a href="mailto:christezoua57@gmail.com?subject=Proposition%20de%20stage%20%E2%80%94%20D%C3%A9veloppement%20Logiciel&body=Bonjour%20Christ%20Esli%2C%0A%0ANous%20souhaiterions%20discuter%20d%27une%20opportunit%C3%A9%20de%20stage..."><img src="https://img.shields.io/badge/Proposer_un_stage-%E2%86%97-d4af37?style=flat-square&labelColor=090b10" alt="Proposer un stage" /></a>
-  <a href="mailto:christezoua57@gmail.com?subject=Projet%20Web%20%2F%203D%20%E2%80%94%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20%C3%A9changer%20autour%20d%27un%20projet%20Web%20%2F%203D..."><img src="https://img.shields.io/badge/Projet_Web_%2F_3D-%E2%86%97-e11d2e?style=flat-square&labelColor=090b10" alt="Projet Web / 3D" /></a>
-  <a href="mailto:christezoua57@gmail.com?subject=Application%20Mobile%20Flutter%20%E2%80%94%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20discuter%20d%27un%20projet%20mobile%20Flutter..."><img src="https://img.shields.io/badge/App_Mobile_Flutter-%E2%86%97-2f7d53?style=flat-square&labelColor=090b10" alt="App Mobile Flutter" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Proposition%20de%20stage%20-%20D%C3%A9veloppement%20Logiciel&body=Bonjour%20Christ%20Esli%2C%0A%0ANous%20souhaiterions%20discuter%20d%27une%20opportunit%C3%A9%20de%20stage..."><img src="https://img.shields.io/badge/Proposer_un_stage-%E2%86%97-d4af37?style=flat-square&labelColor=090b10" alt="Proposer un stage" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Projet%20Web%20%2F%203D%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20%C3%A9changer%20autour%20d%27un%20projet%20Web%20%2F%203D..."><img src="https://img.shields.io/badge/Projet_Web_%2F_3D-%E2%86%97-e11d2e?style=flat-square&labelColor=090b10" alt="Projet Web / 3D" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Application%20Mobile%20Flutter%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20discuter%20d%27un%20projet%20mobile%20Flutter..."><img src="https://img.shields.io/badge/App_Mobile_Flutter-%E2%86%97-2f7d53?style=flat-square&labelColor=090b10" alt="App Mobile Flutter" /></a>
   <a href="mailto:christezoua57@gmail.com?subject=Collaboration%20IA%20%2F%20Data&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20collaborer%20sur%20un%20projet%20IA%20%2F%20Data..."><img src="https://img.shields.io/badge/Collaboration_IA_%2F_Data-%E2%86%97-382f27?style=flat-square&labelColor=090b10" alt="Collaboration IA / Data" /></a>
 </p>
 </details>
