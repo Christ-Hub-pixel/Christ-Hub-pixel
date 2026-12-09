@@ -1,27 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="422" height="44" viewBox="0 0 422 44" role="img" aria-label="Ouvrir la démo live YODO">
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="48" viewBox="0 0 422 48" role="img" aria-label="Tester la démo live YODO">
   <defs>
-    <linearGradient id="ctaBeam" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1a14"/>
+      <stop offset="100%" stop-color="#11241b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#6ee7b7" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="ctaClip"><rect x="0.5" y="0.5" width="421" height="43" rx="12"/></clipPath>
+    <clipPath id="clip"><rect x="0.5" y="0.5" width="421" height="47" rx="13"/></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: cPulse 2.4s cubic-bezier(0.2,0.8,0.2,1) infinite; }
-      .cta-beam { animation: cSweep 5.8s ease-in-out infinite; }
-      .cta-arrow { animation: cArrow 3s ease-in-out infinite; }
-      @keyframes cPulse { 0% { transform: scale(1); opacity: 0.75; } 70%, 100% { transform: scale(2.4); opacity: 0; } }
-      @keyframes cSweep { 0% { transform: translateX(-140px); opacity: 0; } 20% { opacity: 0.9; } 60% { transform: translateX(480px); opacity: 0.9; } 75%, 100% { transform: translateX(480px); opacity: 0; } }
-      @keyframes cArrow { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(2px,-1px); } }
-      @media (prefers-reduced-motion: reduce) { .pulse-ring, .cta-beam, .cta-arrow { animation: none !important; } }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.2s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .beam { animation: sweep 5.2s ease-in-out infinite; }
+      .arrow { animation: nudge 2.6s ease-in-out infinite; }
+      @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes sweep { 0% { transform: translateX(-140px); opacity: 0; } 20% { opacity: 0.95; } 60% { transform: translateX(480px); opacity: 0.95; } 75%, 100% { transform: translateX(480px); opacity: 0; } }
+      @keyframes nudge { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(2.5px,-1.5px); } }
+      @media (prefers-reduced-motion: reduce) { .pulse-ring, .beam, .arrow { animation: none !important; } }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="421" height="43" rx="12" fill="#0d1d16" stroke="#2f7d53" stroke-width="1"/>
-  <g clip-path="url(#ctaClip)"><rect class="cta-beam" x="0" y="0.5" width="120" height="1.6" fill="url(#ctaBeam)"/></g>
-  <circle class="pulse-ring" cx="24" cy="22" r="4" fill="#34d399"/>
-  <circle cx="24" cy="22" r="3.6" fill="#6ee7b7"/>
-  <text x="38" y="26" fill="#a7f3d0" class="sans" font-size="12.5" font-weight="700">Tester la démo live YODO</text>
-  <text x="400" y="26" text-anchor="end" fill="#6ee7b7" class="mono cta-arrow" font-size="11" font-weight="700">yodo.vercel.app ↗</text>
+  <g clip-path="url(#clip)">
+    <rect x="0.5" y="0.5" width="421" height="47" rx="13" fill="url(#bg)"/>
+    <rect class="beam" x="0" y="0.5" width="130" height="2" fill="url(#beam)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="421" height="47" rx="13" fill="none" stroke="#2f7d53" stroke-width="1"/>
+  <circle class="pulse-ring" cx="24" cy="24" r="4.2" fill="#34d399"/>
+  <circle cx="24" cy="24" r="3.6" fill="#6ee7b7"/>
+  <text x="40" y="28.5" fill="#d1fae5" class="sans" font-size="13" font-weight="700">Tester la démo live YODO</text>
+  <text x="400" y="28.5" text-anchor="end" fill="#6ee7b7" class="mono arrow" font-size="11" font-weight="700">yodo.vercel.app ↗</text>
 </svg>

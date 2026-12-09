@@ -13,22 +13,16 @@
 <!-- 04 · PROJETS EN VEDETTE (GRILLE BENTO 2×2 CLIQUABLE) -->
 <img src="./assets/projects-header.svg" alt="04 · Projets en vedette" width="100%" />
 
-<p>
-  <a href="https://github.com/Christ-Hub-pixel/YODO"><img src="./assets/project-yodo.svg" alt="01. YODO — Boutique web multipage 3D" width="49%" /></a>
-  &nbsp;
-  <a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche"><img src="./assets/project-analyse.svg" alt="02. Analyse Comparative de Marché — Outil Python CLI" width="49%" /></a>
+<p align="center">
+  <a href="https://github.com/Christ-Hub-pixel/YODO"><img src="./assets/project-yodo.svg" alt="01. YODO — Boutique web multipage 3D" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche"><img src="./assets/project-analyse.svg" alt="02. Analyse Comparative de Marché — Outil Python CLI" width="48.5%" /></a>
 </p>
 
-<p>
-  <a href="https://github.com/Christ-Hub-pixel/codelingo6"><img src="./assets/project-codelingo.svg" alt="03. CodeLingo — Application mobile Flutter" width="49%" /></a>
-  &nbsp;
-  <a href="https://github.com/Christ-Hub-pixel/amazon_scraper"><img src="./assets/project-scraper.svg" alt="04. Amazon Scraper — Python POO et MVC" width="49%" /></a>
+<p align="center">
+  <a href="https://github.com/Christ-Hub-pixel/codelingo6"><img src="./assets/project-codelingo.svg" alt="03. CodeLingo — Application mobile Flutter" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/amazon_scraper"><img src="./assets/project-scraper.svg" alt="04. Amazon Scraper — Python POO et MVC" width="48.5%" /></a>
 </p>
 
-<p>
-  <a href="https://yodo-clothing-brand.vercel.app"><img src="./assets/cta-yodo-demo.svg" alt="Tester la démo live YODO" width="49%" /></a>
-  &nbsp;
-  <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/cta-all-repos.svg" alt="Explorer tous les 46 dépôts GitHub" width="49%" /></a>
+<p align="center">
+  <a href="https://yodo-clothing-brand.vercel.app"><img src="./assets/cta-yodo-demo.svg" alt="Tester la démo live YODO" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/cta-all-repos.svg" alt="Explorer tous les 46 dépôts GitHub" width="48.5%" /></a>
 </p>
 
 <br />
@@ -52,11 +46,8 @@
 <!-- 08 · RESTONS EN CONTACT -->
 <img src="./assets/contact-header.svg" alt="08 · Restons en contact" width="100%" />
 
-<p>
-  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="24.2%" /></a>
-  <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="24.2%" /></a>
-  <a href="mailto:christezoua57@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="24.2%" /></a>
-  <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/contact-github.svg" alt="GitHub" width="24.2%" /></a>
+<p align="center">
+  <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="24%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="24%" /></a> <a href="mailto:christezoua57@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="24%" /></a> <a href="https://github.com/Christ-Hub-pixel?tab=repositories"><img src="./assets/contact-github.svg" alt="GitHub" width="24%" /></a>
 </p>
 
 </div>

@@ -1,85 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="422" height="178" viewBox="0 0 422 178" role="img" aria-label="03. CodeLingo — Application mobile Flutter">
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="192" viewBox="0 0 422 192" role="img" aria-label="03. CodeLingo — Application mobile Flutter">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0a0c12"/>
-      <stop offset="100%" stop-color="#171217"/>
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="60%" stop-color="#121016"/>
+      <stop offset="100%" stop-color="#1c1612"/>
     </linearGradient>
     <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#f4d77a" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#f8e192" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
     </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.75" fill="#d4af37" opacity="0.09"/>
+      <circle cx="2" cy="2" r="0.8" fill="#d4af37" opacity="0.1"/>
     </pattern>
-    <linearGradient id="cardBeamGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f4d77a" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#f4d77a" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#f4d77a" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="pClip">
-      <rect x="0.5" y="0.5" width="421" height="177" rx="16"/>
-    </clipPath>
+    <clipPath id="clip"><rect x="0.5" y="0.5" width="421" height="191" rx="16"/></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .card-beam { animation: pSweep 8.1s ease-in-out 1.6s infinite; }
-      .icon-float { animation: pFloat 4.0s ease-in-out 1.6s infinite; }
-      .arrow-nudge { animation: pArrow 3.2s ease-in-out 1.6s infinite; }
-      @keyframes pSweep {
-        0% { transform: translateX(-140px); opacity: 0; }
-        18% { opacity: 0.9; }
-        58% { transform: translateX(480px); opacity: 0.9; }
-        72%, 100% { transform: translateX(480px); opacity: 0; }
-      }
-      @keyframes pFloat {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-2px); }
-      }
-      @keyframes pArrow {
-        0%, 100% { transform: translate(0px, 0px); opacity: 0.88; }
-        50% { transform: translate(2px, -1.5px); opacity: 1; }
-      }
+      .comet { stroke-dasharray: 80 1160; animation: orbit 7.2s linear 2.1s infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s cubic-bezier(0.2,0.8,0.2,1) infinite; }
+      .line-1 { animation: typeBar 3.6s ease-in-out 0.0s infinite; }
+      .line-2 { animation: typeBar 3.6s ease-in-out 0.45s infinite; }
+      .line-3 { animation: typeBar 3.6s ease-in-out 0.9s infinite; }
+      .cur { animation: blink 1s steps(2, start) infinite; }
+      .arrow-nudge { animation: nudge 3.1s ease-in-out 0.8s infinite; }
+      @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1240; } }
+      @keyframes pulse { 0% { transform: scale(1); opacity: 0.85; } 75%, 100% { transform: scale(2.5); opacity: 0; } }
+      @keyframes typeBar { 0%, 100% { opacity: 0.35; } 45% { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes nudge { 0%, 100% { transform: translate(0,0); } 50% { transform: translate(2.5px,-1.5px); } }
       @media (prefers-reduced-motion: reduce) {
-        .card-beam, .icon-float, .arrow-nudge { animation: none !important; }
+        .comet, .pulse-ring, .line-1, .line-2, .line-3, .cur, .arrow-nudge { animation: none !important; opacity: 1 !important; }
       }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="421" height="177" rx="16" fill="url(#bg)" stroke="#3a3128" stroke-width="1"/>
-  <rect x="1" y="1" width="420" height="176" rx="15" fill="url(#dots)"/>
-  <rect x="20" y="0.5" width="382" height="1.3" fill="url(#topSheen)"/>
-  <g clip-path="url(#pClip)"><rect class="card-beam" x="0" y="0.5" width="110" height="1.8" fill="url(#cardBeamGrad)"/></g>
-  <rect x="0.5" y="20" width="3.5" height="62" rx="1.75" fill="#d4af37"/>
+  <g clip-path="url(#clip)">
+    <rect x="0.5" y="0.5" width="421" height="191" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="420" height="190" rx="15" fill="url(#dots)"/>
+    <rect x="0" y="0" width="422" height="192" fill="url(#glow)"/>
+    <rect x="20" y="0.5" width="382" height="1.4" fill="url(#topSheen)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="421" height="191" rx="16" fill="none" stroke="#3c3328" stroke-width="1"/>
+  <rect class="comet" x="0.5" y="0.5" width="421" height="191" rx="16" fill="none" stroke="#f8e192" stroke-width="1.6"/>
+  <rect x="0.5" y="22" width="3.5" height="64" rx="1.75" fill="#d4af37"/>
 
-  <!-- Icon Emblem -->
-  <rect x="22" y="18" width="40" height="40" rx="11" fill="#151218" stroke="#f4d77a" stroke-opacity="0.45"/>
+  <!-- Left Icon -->
+  <rect x="22" y="18" width="40" height="40" rx="11" fill="#161318" stroke="#f4d77a" stroke-opacity="0.5"/>
   <g transform="translate(30, 26)" fill="none" stroke="#f4d77a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <g class="icon-float"><rect x="6" y="2" width="12" height="20" rx="2.5"/><polyline points="10,9 8,11.5 10,14"/><polyline points="14,9 16,11.5 14,14"/><line x1="11" y1="18" x2="13" y2="18"/></g>
+    <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+    <polyline points="10,9.5 8,11.5 10,13.5"/>
+    <polyline points="14,9.5 16,11.5 14,13.5"/>
+    <circle cx="12" cy="18.5" r="0.8" fill="#f4d77a"/>
   </g>
 
-  <!-- Number + Title -->
+  <!-- Title -->
   <text x="74" y="34" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · MOBILE EDTECH</text>
-  <text x="74" y="54" fill="#fff9eb" class="sans" font-size="16.5" font-weight="700">CodeLingo</text>
+  <text x="74" y="54" fill="#fff9eb" class="sans" font-size="17" font-weight="800">CodeLingo</text>
 
-  <rect x="312" y="20" width="90" height="22" rx="11" fill="#1e1912" stroke="#d4af37" stroke-opacity="0.55"/>
-  <circle cx="326" cy="31" r="3" fill="#f4d77a"/>
-  <text x="337" y="34.5" fill="#f5da82" class="mono" font-size="9.5" font-weight="700">EN COURS</text>
+  <!-- Status Badge -->
+  <rect x="304" y="19" width="98" height="22" rx="11" fill="#201a10" stroke="#d4af37" stroke-opacity="0.65"/>
+  <circle class="pulse-ring" cx="319" cy="30" r="3.2" fill="#d4af37"/>
+  <circle cx="319" cy="30" r="2.8" fill="#f8e192"/>
+  <text x="330" y="33.5" fill="#f5da82" class="mono" font-size="9.5" font-weight="700">EN COURS</text>
+
+  <!-- Bespoke Mini Animated Mobile Screen Widget (Right Side) -->
+  <rect x="342" y="56" width="54" height="72" rx="10" fill="#0d0f15" stroke="#f4d77a" stroke-opacity="0.4"/>
+  <rect x="361" y="61" width="16" height="2.5" rx="1.2" fill="#4a423a"/>
+  <rect class="line-1" x="350" y="72" width="32" height="4" rx="2" fill="#f4d77a"/>
+  <rect class="line-2" x="350" y="82" width="24" height="4" rx="2" fill="#ff6b78"/>
+  <rect class="line-3" x="350" y="92" width="36" height="4" rx="2" fill="#6ee7b7"/>
+  <rect x="350" y="102" width="18" height="4" rx="2" fill="#aba295" fill-opacity="0.6"/>
+  <rect class="cur" x="371" y="101" width="4" height="6" rx="1" fill="#f8e192"/>
+  <rect x="358" y="119" width="22" height="3" rx="1.5" fill="#d4af37" fill-opacity="0.45"/>
 
   <!-- Description -->
-  <text x="22" y="83" fill="#d0c8ba" class="sans" font-size="12.5">Application mobile Flutter dédiée à l'apprentissage</text>
-  <text x="22" y="101" fill="#aba295" class="sans" font-size="12">interactif et progressif de la programmation.</text>
+  <text x="22" y="84" fill="#d8d1c4" class="sans" font-size="12.5">Application mobile Flutter dédiée à</text>
+  <text x="22" y="103" fill="#aba295" class="sans" font-size="12">l'apprentissage interactif du code.</text>
 
   <!-- Tech Pills -->
-  <rect x="22" y="114" width="46" height="20" rx="6" fill="#211317" stroke="#ff6b78" stroke-opacity="0.55"/>
-  <text x="45.0" y="127.5" text-anchor="middle" fill="#ffb3ba" class="mono" font-size="9.8" font-weight="600">Dart</text>
-  <rect x="75" y="114" width="62" height="20" rx="6" fill="#161419" stroke="#443a31" stroke-opacity="1"/>
-  <text x="106.0" y="127.5" text-anchor="middle" fill="#e5dfd5" class="mono" font-size="9.8" font-weight="600">Flutter</text>
-  <rect x="144" y="114" width="72" height="20" rx="6" fill="#161419" stroke="#443a31" stroke-opacity="1"/>
-  <text x="180.0" y="127.5" text-anchor="middle" fill="#e5dfd5" class="mono" font-size="9.8" font-weight="600">Mobile UI</text>
+  <rect x="22" y="122" width="48" height="21" rx="6" fill="#211317" stroke="#ff6b78" stroke-opacity="0.55"/>
+  <text x="46" y="136" text-anchor="middle" fill="#ffb3ba" class="mono" font-size="9.8" font-weight="600">Dart</text>
+  <rect x="77" y="122" width="60" height="21" rx="6" fill="#18151b" stroke="#4a4036"/>
+  <text x="107" y="136" text-anchor="middle" fill="#f5da82" class="mono" font-size="9.8" font-weight="600">Flutter</text>
+  <rect x="144" y="122" width="72" height="21" rx="6" fill="#18151b" stroke="#4a4036"/>
+  <text x="180" y="136" text-anchor="middle" fill="#e5dfd5" class="mono" font-size="9.8" font-weight="600">Mobile UI</text>
 
-  <!-- Footer Strip -->
-  <line x1="22" y1="145" x2="400" y2="145" stroke="#d4af37" stroke-opacity="0.14"/>
-  <text x="22" y="164" fill="#aba295" class="mono" font-size="10.5">Christ-Hub-pixel/codelingo6</text>
-  <text x="400" y="164" text-anchor="end" fill="#f4d77a" class="mono arrow-nudge" font-size="11" font-weight="700">Ouvrir le repo ↗</text>
+  <!-- Footer -->
+  <line x1="22" y1="156" x2="400" y2="156" stroke="#d4af37" stroke-opacity="0.16"/>
+  <text x="22" y="176" fill="#aba295" class="mono" font-size="10.5">Christ-Hub-pixel/codelingo6</text>
+  <text x="400" y="176" text-anchor="end" fill="#f5da82" class="mono arrow-nudge" font-size="11" font-weight="700">Ouvrir le repo ↗</text>
 </svg>
