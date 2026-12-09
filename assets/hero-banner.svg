@@ -83,8 +83,25 @@
         60% { transform: translateX(920px); opacity: 0.9; }
         75%, 100% { transform: translateX(920px); opacity: 0; }
       }
+      .mono-glow {
+        animation: monoGlow 4.6s ease-in-out infinite;
+      }
+      .code-1 { opacity: 0; animation: codeIn 0.45s ease-out 0.15s forwards; }
+      .code-2 { opacity: 0; animation: codeIn 0.45s ease-out 0.28s forwards; }
+      .code-3 { opacity: 0; animation: codeIn 0.45s ease-out 0.41s forwards; }
+      .code-4 { opacity: 0; animation: codeIn 0.45s ease-out 0.54s forwards; }
+      .code-5 { opacity: 0; animation: codeIn 0.45s ease-out 0.67s forwards; }
+      .code-6 { opacity: 0; animation: codeIn 0.45s ease-out 0.80s forwards; }
+      @keyframes monoGlow {
+        0%, 100% { stroke-opacity: 0.75; filter: drop-shadow(0 0 0px rgba(244,215,122,0)); }
+        50% { stroke-opacity: 1; filter: drop-shadow(0 0 6px rgba(244,215,122,0.35)); }
+      }
+      @keyframes codeIn {
+        from { opacity: 0; transform: translateX(-6px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .pulse-ring, .cursor-blink, .glow-breathe, .beam-sweep { animation: none !important; }
+        .pulse-ring, .cursor-blink, .glow-breathe, .beam-sweep, .mono-glow, .code-1, .code-2, .code-3, .code-4, .code-5, .code-6 { animation: none !important; opacity: 1 !important; }
       }
     </style>
   </defs>
@@ -121,7 +138,7 @@
   <line x1="28" y1="52" x2="832" y2="52" stroke="#d4af37" stroke-opacity="0.18"/>
 
   <!-- Luxury Monogram Badge -->
-  <rect x="28" y="70" width="54" height="54" rx="14" fill="#141117" stroke="url(#gold)" stroke-width="1.5"/>
+  <rect class="mono-glow" x="28" y="70" width="54" height="54" rx="14" fill="#141117" stroke="url(#gold)" stroke-width="1.5"/>
   <rect x="32" y="74" width="46" height="46" rx="10" fill="none" stroke="#f4d77a" stroke-opacity="0.16" stroke-width="1"/>
   <text x="55" y="104" text-anchor="middle" fill="url(#gold)" class="sans" font-size="22" font-weight="800" letter-spacing="1">CE</text>
 
@@ -173,21 +190,33 @@
   </g>
   <line x1="538" y1="114" x2="538" y2="234" stroke="#ffffff" stroke-opacity="0.07"/>
 
+  <g class="code-1">
   <text x="548" y="128" fill="#f5da82" class="mono" font-size="11.5">const</text>
   <text x="588" y="128" fill="#fff9eb" class="mono" font-size="11.5">dev = {</text>
+  </g>
 
+  <g class="code-2">
   <text x="560" y="149" fill="#ff6b78" class="mono" font-size="11.5">role:</text>
   <text x="602" y="149" fill="#f5da82" class="mono" font-size="11.5">"Génie Logiciel L2",</text>
+  </g>
 
+  <g class="code-3">
   <text x="560" y="170" fill="#ff6b78" class="mono" font-size="11.5">stack:</text>
   <text x="608" y="170" fill="#f5da82" class="mono" font-size="11.5">["Python","Flutter","JS"],</text>
+  </g>
 
+  <g class="code-4">
   <text x="560" y="191" fill="#ff6b78" class="mono" font-size="11.5">awards:</text>
   <text x="614" y="191" fill="#fff1cc" class="mono" font-size="11.5">["2e IIT", "3e Vibeathon"],</text>
+  </g>
 
+  <g class="code-5">
   <text x="560" y="212" fill="#ff6b78" class="mono" font-size="11.5">motto:</text>
   <text x="608" y="212" fill="#9ef0c0" class="mono" font-size="11.5">"Apprendre en bâtissant"</text>
+  </g>
 
+  <g class="code-6">
   <text x="548" y="231" fill="#f5da82" class="mono" font-size="11.5">};</text>
+  </g>
   <rect class="cursor-blink" x="566" y="220" width="7" height="13" rx="1.5" fill="#f4d77a"/>
 </svg>
