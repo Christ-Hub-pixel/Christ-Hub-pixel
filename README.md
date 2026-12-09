@@ -2,7 +2,7 @@
 
 <!-- 00 · HERO ID -->
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Ezoua Emian Christ Esli — Développeur Web, Mobile et IA" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Ezoua Emian Christ Esli - Développeur Web, Mobile et IA" width="100%" />
 </p>
 
 <!-- NAVIGATION RAPIDE INTERACTIVE -->
@@ -27,11 +27,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Christ-Hub-pixel/YODO"><img src="./assets/project-yodo.svg" alt="01. YODO — Boutique web multipage 3D" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche"><img src="./assets/project-analyse.svg" alt="02. Analyse Comparative de Marché — Outil Python CLI" width="48.5%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/YODO"><img src="./assets/project-yodo.svg" alt="01. YODO - Boutique web multipage 3D" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/AnalyseComparativeMarche"><img src="./assets/project-analyse.svg" alt="02. Analyse Comparative de Marché - Outil Python CLI" width="48.5%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Christ-Hub-pixel/codelingo6"><img src="./assets/project-codelingo.svg" alt="03. CodeLingo — Application mobile Flutter" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/amazon_scraper"><img src="./assets/project-scraper.svg" alt="04. Amazon Scraper — Python POO et MVC" width="48.5%" /></a>
+  <a href="https://github.com/Christ-Hub-pixel/codelingo6"><img src="./assets/project-codelingo.svg" alt="03. CodeLingo - Application mobile Flutter" width="48.5%" /></a> <a href="https://github.com/Christ-Hub-pixel/amazon_scraper"><img src="./assets/project-scraper.svg" alt="04. Amazon Scraper - Python POO et MVC" width="48.5%" /></a>
 </p>
 
 <p align="center">
@@ -65,11 +65,11 @@
 </div>
 
 <details>
-<summary><b>Mode Recruteur — Fiche Express Stage &amp; Disponibilité</b></summary>
+<summary><b>Mode Recruteur - Fiche Express Stage &amp; Disponibilité</b></summary>
 <br />
 <div align="center">
   <p align="center">
-    <img src="./assets/recruiter-card.svg" alt="Fiche Recruteur — Formation, Stage recherché et Distinctions 2026" width="100%" />
+    <img src="./assets/recruiter-card.svg" alt="Fiche Recruteur - Formation, Stage recherché et Distinctions 2026" width="100%" />
   </p>
   <p align="center">
     <a href="https://christ-hub-pixel.github.io/portfolio/"><img src="./assets/recruiter-cta-portfolio.svg" alt="Portfolio interactif" width="32%" /></a> <a href="https://linkedin.com/in/emian-ezoua"><img src="./assets/recruiter-cta-linkedin.svg" alt="Profil LinkedIn" width="32%" /></a> <a href="mailto:christezoua57@gmail.com?subject=Opportunit%C3%A9%20de%20stage%20%E2%80%94%20Ezoua%20Emian%20Christ%20Esli&body=Bonjour%20Christ%20Esli%2C%0A%0AJ%27ai%20consult%C3%A9%20votre%20profil%20GitHub%20et%20je%20souhaiterais%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27un%20stage."><img src="./assets/recruiter-cta-stage.svg" alt="Proposer un stage par email" width="32%" /></a>
@@ -90,7 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/bento-stats.svg" alt="Tableau de bord GitHub animé — Activité et Langages" width="100%" />
+  <img src="./assets/bento-stats.svg" alt="Tableau de bord GitHub animé - Activité et Langages" width="100%" />
 </p>
 
 <p align="center">
@@ -110,7 +110,7 @@
 </div>
 
 <details>
-<summary><b>💬 Actions rapides — Démarrer une discussion pré-remplie en 1 clic</b></summary>
+<summary><b>💬 Actions rapides - Démarrer une discussion pré-remplie en 1 clic</b></summary>
 <br />
 <p align="center">
   <a href="mailto:christezoua57@gmail.com?subject=Proposition%20de%20stage%20%E2%80%94%20D%C3%A9veloppement%20Logiciel&body=Bonjour%20Christ%20Esli%2C%0A%0ANous%20souhaiterions%20discuter%20d%27une%20opportunit%C3%A9%20de%20stage..."><img src="https://img.shields.io/badge/Proposer_un_stage-%E2%86%97-d4af37?style=flat-square&labelColor=090b10" alt="Proposer un stage" /></a>
@@ -124,7 +124,7 @@
 
 <!-- FOOTER SIGNATURE -->
 <p align="center">
-  <img src="./assets/footer-wave.svg" alt="Ezoua Emian Christ Esli — Grand-Bassam, CI" width="100%" />
+  <img src="./assets/footer-wave.svg" alt="Ezoua Emian Christ Esli - Grand-Bassam, CI" width="100%" />
 </p>
 
 </div>
