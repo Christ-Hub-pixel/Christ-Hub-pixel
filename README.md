@@ -7,11 +7,11 @@
 
 <!-- NAVIGATION RAPIDE INTERACTIVE -->
 <p align="center">
-  <a href="#profil"><img src="https://img.shields.io/badge/01_·_PROFIL-141218?style=flat-square&labelColor=090b10&color=d4af37" alt="Aller au profil" /></a>
-  <a href="#projets"><img src="https://img.shields.io/badge/04_·_PROJETS-141218?style=flat-square&labelColor=090b10&color=e11d2e" alt="Aller aux projets" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/06_·_STACK-141218?style=flat-square&labelColor=090b10&color=d4af37" alt="Aller à la stack" /></a>
-  <a href="#stats"><img src="https://img.shields.io/badge/07_·_STATS_%26_LIVE-141218?style=flat-square&labelColor=090b10&color=2f7d53" alt="Aller aux statistiques" /></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/08_·_CONTACT-141218?style=flat-square&labelColor=090b10&color=e11d2e" alt="Aller au contact" /></a>
+  <a href="#profil"><img src="./assets/nav-profil.svg" alt="01 · Profil" height="32" /></a>
+  <a href="#projets"><img src="./assets/nav-projets.svg" alt="04 · Projets" height="32" /></a>
+  <a href="#stack"><img src="./assets/nav-stack.svg" alt="06 · Stack" height="32" /></a>
+  <a href="#stats"><img src="./assets/nav-stats.svg" alt="07 · Stats et Live" height="32" /></a>
+  <a href="#contact"><img src="./assets/nav-contact.svg" alt="08 · Contact" height="32" /></a>
 </p>
 
 <!-- 01–03 · PROFIL, LOCALISATION & FOCUS -->
@@ -109,13 +109,13 @@
 </div>
 
 <details>
-<summary><b>💬 Actions rapides - Démarrer une discussion pré-remplie en 1 clic</b></summary>
+<summary><b>Actions rapides - Démarrer une discussion pré-remplie en 1 clic</b></summary>
 <br />
 <p align="center">
-  <a href="mailto:christezoua57@gmail.com?subject=Proposition%20de%20stage%20-%20D%C3%A9veloppement%20Logiciel&body=Bonjour%20Christ%20Esli%2C%0A%0ANous%20souhaiterions%20discuter%20d%27une%20opportunit%C3%A9%20de%20stage..."><img src="https://img.shields.io/badge/Proposer_un_stage-%E2%86%97-d4af37?style=flat-square&labelColor=090b10" alt="Proposer un stage" /></a>
-  <a href="mailto:christezoua57@gmail.com?subject=Projet%20Web%20%2F%203D%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20%C3%A9changer%20autour%20d%27un%20projet%20Web%20%2F%203D..."><img src="https://img.shields.io/badge/Projet_Web_%2F_3D-%E2%86%97-e11d2e?style=flat-square&labelColor=090b10" alt="Projet Web / 3D" /></a>
-  <a href="mailto:christezoua57@gmail.com?subject=Application%20Mobile%20Flutter%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20discuter%20d%27un%20projet%20mobile%20Flutter..."><img src="https://img.shields.io/badge/App_Mobile_Flutter-%E2%86%97-2f7d53?style=flat-square&labelColor=090b10" alt="App Mobile Flutter" /></a>
-  <a href="mailto:christezoua57@gmail.com?subject=Collaboration%20IA%20%2F%20Data&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20collaborer%20sur%20un%20projet%20IA%20%2F%20Data..."><img src="https://img.shields.io/badge/Collaboration_IA_%2F_Data-%E2%86%97-382f27?style=flat-square&labelColor=090b10" alt="Collaboration IA / Data" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Proposition%20de%20stage%20-%20D%C3%A9veloppement%20Logiciel&body=Bonjour%20Christ%20Esli%2C%0A%0ANous%20souhaiterions%20discuter%20d%27une%20opportunit%C3%A9%20de%20stage..."><img src="./assets/action-stage.svg" alt="Proposer un stage" height="32" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Projet%20Web%20%2F%203D%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20%C3%A9changer%20autour%20d%27un%20projet%20Web%20%2F%203D..."><img src="./assets/action-web.svg" alt="Projet Web / 3D" height="32" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Application%20Mobile%20Flutter%20-%20Collaboration&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20discuter%20d%27un%20projet%20mobile%20Flutter..."><img src="./assets/action-mobile.svg" alt="App Mobile Flutter" height="32" /></a>
+  <a href="mailto:christezoua57@gmail.com?subject=Collaboration%20IA%20%2F%20Data&body=Bonjour%20Christ%20Esli%2C%0A%0AJe%20souhaite%20collaborer%20sur%20un%20projet%20IA%20%2F%20Data..."><img src="./assets/action-ia.svg" alt="Collaboration IA / Data" height="32" /></a>
 </p>
 </details>
 
