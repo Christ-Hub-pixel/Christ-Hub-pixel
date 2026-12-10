@@ -150,7 +150,7 @@
   <circle class="live-pulse" cx="22" cy="23" r="3.6" fill="#34d399"/>
   <circle cx="22" cy="23" r="3.2" fill="#6ee7b7"/>
   <text x="34" y="27" fill="#aba295" class="mono" font-size="10" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS · 12M</text>
-  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->895<!-- KPI_CONTRIB_END --></text>
+  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->896<!-- KPI_CONTRIB_END --></text>
   <text x="82" y="60" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">ACTIF</text>
   <path class="spark-draw" d="M168 62 L182 58 L194 60 L208 46 L220 34 L234 50 L246 44 L258 38" fill="none" stroke="#f4d77a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
@@ -170,7 +170,7 @@
   <rect x="601" y="0.5" width="240" height="1.2" fill="url(#topSheen)"/>
   <rect x="601" y="18" width="4" height="11" rx="2" fill="#d4af37"/>
   <text x="613" y="27" fill="#aba295" class="mono" font-size="10" font-weight="700" letter-spacing="1.2">COMMUNAUTÉ &amp; ÉTOILES</text>
-  <text x="601" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_FOLLOWERS_START -->39<!-- KPI_FOLLOWERS_END --></text>
+  <text x="601" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_FOLLOWERS_START -->40<!-- KPI_FOLLOWERS_END --></text>
   <text x="642" y="60" fill="#aba295" class="mono" font-size="10.5">followers</text>
   <rect x="758" y="40" width="84" height="26" rx="8" fill="#181412" stroke="#d4af37" stroke-opacity="0.5"/>
   <text x="800" y="57" text-anchor="middle" fill="#f5da82" class="mono" font-size="11.5" font-weight="700">★ <!-- KPI_STARS_START -->5<!-- KPI_STARS_END --> stars</text>

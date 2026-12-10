@@ -260,7 +260,7 @@
   <text x="220" y="235" text-anchor="middle" fill="#fff9eb" class="sans" font-size="10.5" font-weight="700" letter-spacing="0.4">IA &amp; DATA</text>
 
   <rect x="272" y="218" width="140" height="26" rx="13" fill="#151319" stroke="#4c433a" stroke-width="1"/>
-  <text x="342" y="235" text-anchor="middle" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700"><!-- HERO_STATS_START -->20 REPOS · 895+<!-- HERO_STATS_END --></text>
+  <text x="342" y="235" text-anchor="middle" fill="#f4d77a" class="mono" font-size="10.5" font-weight="700"><!-- HERO_STATS_START -->20 REPOS · 896+<!-- HERO_STATS_END --></text>
 
   <!-- Right Code Panel -->
   <rect x="506" y="70" width="326" height="174" rx="14" fill="url(#codeBg)" stroke="#d4af37" stroke-opacity="0.32"/>
