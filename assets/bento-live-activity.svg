@@ -56,10 +56,10 @@
   <rect x="22" y="56" width="290" height="34" rx="10" fill="#0d2118" stroke="#2f7d53" stroke-width="1"/>
   <circle class="pulse-ring" cx="38" cy="73" r="4" fill="#34d399"/>
   <circle cx="38" cy="73" r="3.4" fill="#6ee7b7"/>
-  <text x="52" y="77" fill="#d1fae5" class="mono" font-size="11" font-weight="700"><!-- SMART_STATUS_START -->REPOS · RÉPONSE DEMAIN<!-- SMART_STATUS_END --></text>
+  <text x="52" y="77" fill="#d1fae5" class="mono" font-size="11" font-weight="700"><!-- SMART_STATUS_START -->MODE PROJETS &amp; VEILLE IA<!-- SMART_STATUS_END --></text>
 
   <text x="22" y="114" fill="#aba295" class="mono" font-size="10">HEURE LOCALE</text>
-  <text x="312" y="114" text-anchor="end" fill="#fff9eb" class="mono" font-size="11" font-weight="700"><!-- LIVE_CLOCK_START -->04:38 GMT<!-- LIVE_CLOCK_END --> · CI</text>
+  <text x="312" y="114" text-anchor="end" fill="#fff9eb" class="mono" font-size="11" font-weight="700"><!-- LIVE_CLOCK_START -->21:46 GMT<!-- LIVE_CLOCK_END --> · CI</text>
 
   <text x="22" y="136" fill="#aba295" class="mono" font-size="10">SAISON</text>
   <text x="312" y="136" text-anchor="end" fill="#dceeff" class="sans" font-size="11.5" font-weight="600"><!-- LIVE_SEASON_START -->Hiver - Flocons<!-- LIVE_SEASON_END --></text>
