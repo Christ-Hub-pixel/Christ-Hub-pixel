@@ -129,7 +129,7 @@
 
   <text x="534" y="70" fill="#fff9eb" class="sans" font-size="17" font-weight="700" letter-spacing="0.2">GRAND-BASSAM, CI</text>
   <circle class="live-dot" cx="539" cy="87" r="3" fill="#34d399"/>
-  <text x="549" y="91" fill="#d0c8ba" class="mono" font-size="12"><!-- CLOCK_START -->11:09 GMT<!-- CLOCK_END --> · Côte d'Ivoire</text>
+  <text x="549" y="91" fill="#d0c8ba" class="mono" font-size="12"><!-- CLOCK_START -->04:38 GMT<!-- CLOCK_END --> · Côte d'Ivoire</text>
 
   <rect x="534" y="100" width="224" height="19" rx="9.5" fill="#c1121f" fill-opacity="0.22" stroke="#ff6b78" stroke-opacity="0.55"/>
   <text x="646" y="113" text-anchor="middle" fill="#ffd8dc" class="mono" font-size="10" font-weight="700">STAGE · PROJETS · COLLABORATIONS</text>
