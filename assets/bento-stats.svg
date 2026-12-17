@@ -150,7 +150,7 @@
   <circle class="live-pulse" cx="22" cy="23" r="3.6" fill="#34d399"/>
   <circle cx="22" cy="23" r="3.2" fill="#6ee7b7"/>
   <text x="34" y="27" fill="#aba295" class="mono" font-size="10" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS · 12M</text>
-  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->897<!-- KPI_CONTRIB_END --></text>
+  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->915<!-- KPI_CONTRIB_END --></text>
   <text x="82" y="60" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">ACTIF</text>
   <path class="spark-draw" d="M168 62 L182 58 L194 60 L208 46 L220 34 L234 50 L246 44 L258 38" fill="none" stroke="#f4d77a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
@@ -262,7 +262,7 @@
   <!-- LANG_DONUT_START -->
   <g transform="rotate(-90 598 232)" fill="none" stroke-width="9" stroke-linecap="butt">
     <circle cx="598" cy="232" r="32" stroke="#f4d77a" stroke-dasharray="111.6 202" stroke-dashoffset="-0.0"/>
-    <circle cx="598" cy="232" r="32" stroke="#e11d2e" stroke-dasharray="52.8 202" stroke-dashoffset="-111.6"/>
+    <circle cx="598" cy="232" r="32" stroke="#e11d2e" stroke-dasharray="52.7 202" stroke-dashoffset="-111.6"/>
     <circle cx="598" cy="232" r="32" stroke="#e59838" stroke-dasharray="26.4 202" stroke-dashoffset="-164.4"/>
     <circle cx="598" cy="232" r="32" stroke="#34d399" stroke-dasharray="6.0 202" stroke-dashoffset="-190.8"/>
     <circle cx="598" cy="232" r="32" stroke="#c8bfb0" stroke-dasharray="4.3 202" stroke-dashoffset="-196.8"/>
@@ -275,9 +275,9 @@
   <!-- LANG_BARS_START -->
 
   <text x="656" y="155" fill="#fff9eb" class="sans" font-size="11" font-weight="600">Python</text>
-  <text x="836" y="155" text-anchor="end" fill="#f5da82" class="mono" font-size="10" font-weight="700">55%</text>
+  <text x="836" y="155" text-anchor="end" fill="#f5da82" class="mono" font-size="10" font-weight="700">56%</text>
   <rect x="656" y="160" width="180" height="6" rx="3" fill="#1b181f"/>
-  <rect x="656" y="160" width="99" height="6" rx="3" fill="#f4d77a"/>
+  <rect x="656" y="160" width="101" height="6" rx="3" fill="#f4d77a"/>
   <g clip-path="url(#barClip1)"><rect class="glint-1" x="656" y="160" width="44" height="6" fill="url(#barGlint)"/></g>
 
   <text x="656" y="191" fill="#fff9eb" class="sans" font-size="11" font-weight="600">JavaScript</text>
