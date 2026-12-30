@@ -150,7 +150,7 @@
   <circle class="live-pulse" cx="22" cy="23" r="3.6" fill="#34d399"/>
   <circle cx="22" cy="23" r="3.2" fill="#6ee7b7"/>
   <text x="34" y="27" fill="#aba295" class="mono" font-size="10" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS · 12M</text>
-  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->1077<!-- KPI_CONTRIB_END --></text>
+  <text x="20" y="61" fill="#fff9eb" class="sans" font-size="27" font-weight="800"><!-- KPI_CONTRIB_START -->1083<!-- KPI_CONTRIB_END --></text>
   <text x="82" y="60" fill="#6ee7b7" class="mono" font-size="10.5" font-weight="700">ACTIF</text>
   <path class="spark-draw" d="M168 62 L182 58 L194 60 L208 46 L220 34 L234 50 L246 44 L258 38" fill="none" stroke="#f4d77a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
@@ -160,7 +160,7 @@
   <rect x="310" y="18" width="4" height="11" rx="2" fill="#e11d2e"/>
   <text x="322" y="27" fill="#aba295" class="mono" font-size="10" font-weight="700" letter-spacing="1.2">DÉPÔTS GITHUB</text>
   <text x="310" y="61" fill="#f5da82" class="sans" font-size="27" font-weight="800">46</text>
-  <text x="352" y="60" fill="#c8bfb0" class="mono" font-size="10.5"><!-- KPI_REPOS_START -->20 publics<!-- KPI_REPOS_END --></text>
+  <text x="352" y="60" fill="#c8bfb0" class="mono" font-size="10.5"><!-- KPI_REPOS_START -->21 publics<!-- KPI_REPOS_END --></text>
   <rect x="448" y="48" width="100" height="6" rx="3" fill="#1c181d"/>
   <rect x="448" y="48" width="76" height="6" rx="3" fill="#e11d2e"/>
   <text x="548" y="67" text-anchor="end" fill="#ff9aa2" class="mono" font-size="9.5">WEB · MOBILE · IA</text>
@@ -262,10 +262,10 @@
   <!-- LANG_DONUT_START -->
   <g transform="rotate(-90 598 232)" fill="none" stroke-width="9" stroke-linecap="butt">
     <circle cx="598" cy="232" r="32" stroke="#f4d77a" stroke-dasharray="111.2 202" stroke-dashoffset="-0.0"/>
-    <circle cx="598" cy="232" r="32" stroke="#e11d2e" stroke-dasharray="53.1 202" stroke-dashoffset="-111.2"/>
-    <circle cx="598" cy="232" r="32" stroke="#e59838" stroke-dasharray="26.4 202" stroke-dashoffset="-164.3"/>
-    <circle cx="598" cy="232" r="32" stroke="#34d399" stroke-dasharray="6.0 202" stroke-dashoffset="-190.8"/>
-    <circle cx="598" cy="232" r="32" stroke="#c8bfb0" stroke-dasharray="4.3 202" stroke-dashoffset="-196.8"/>
+    <circle cx="598" cy="232" r="32" stroke="#e11d2e" stroke-dasharray="52.9 202" stroke-dashoffset="-111.2"/>
+    <circle cx="598" cy="232" r="32" stroke="#e59838" stroke-dasharray="26.7 202" stroke-dashoffset="-164.1"/>
+    <circle cx="598" cy="232" r="32" stroke="#34d399" stroke-dasharray="6.1 202" stroke-dashoffset="-190.8"/>
+    <circle cx="598" cy="232" r="32" stroke="#c8bfb0" stroke-dasharray="4.2 202" stroke-dashoffset="-196.9"/>
   </g>
   <!-- LANG_DONUT_END -->
   <text x="598" y="230" text-anchor="middle" fill="#fff9eb" class="sans" font-size="15.5" font-weight="800"><!-- LANG_COUNT_START -->22<!-- LANG_COUNT_END --></text>
